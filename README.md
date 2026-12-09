@@ -31,3 +31,12 @@ Open, reproducible benchmark dataset comparing **Year 1 promotional registration
 ## Citation
 
 > Findadomain.name (2026). *2027 Domain Registrar 5-Year Renewal Cost & TCO Dataset (v2027.1)*. CC BY 4.0. https://findadomain.name/registrar-prices
+## 2027 Registrar Comparisons & Launch Stack Tools
+
+- **Startup Domain + LLC + Hosting Bundle Calculator:** https://findadomain.name/startup-bundle-calculator
+- **2027 Registrar Comparisons & Switch Guides:** https://findadomain.name/compare
+  - [Namecheap vs Cloudflare vs Porkbun vs Hostinger (2027)](https://findadomain.name/compare/namecheap-vs-cloudflare-vs-porkbun-vs-hostinger)
+  - [GoDaddy vs Namecheap vs Spaceship (2027)](https://findadomain.name/compare/godaddy-vs-namecheap-vs-spaceship)
+  - [Cloudflare Registrar vs Spaceship vs Porkbun (2027)](https://findadomain.name/compare/cloudflare-vs-spaceship-vs-porkbun)
+  - [Hostinger vs IONOS vs GoDaddy vs Namecheap (2027)](https://findadomain.name/compare/hostinger-vs-ionos-vs-godaddy-vs-namecheap)
+  - [Best Domain Registrar for Startups in 2027 (.com, .ai, .io, .co, .dev)](https://findadomain.name/compare/best-registrar-for-ai-io-dev-startups)
