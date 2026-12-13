@@ -1,0 +1,40 @@
+{
+  "version": "2027.2",
+  "updated": "2026-12-13",
+  "license": "CC BY 4.0",
+  "source": "https://findadomain.name/blog/buying-a-premium-domain-sedo-atom-vs-standard-registration-2027",
+  "rows": [
+    {
+      "path": "Standard Registration",
+      "typical_cost_usd_low": 6.48,
+      "typical_cost_usd_high": 89.98,
+      "timeline": "Minutes",
+      "empirical_finding": "61.0% of random two-word .coms and 99.7% of alt-TLDs for taken .coms are unregistered",
+      "renewal_behavior": "Standard registrar renewal ($10.88-$80/yr)"
+    },
+    {
+      "path": "Atom (Curated Brandables)",
+      "typical_cost_usd_low": 1500,
+      "typical_cost_usd_high": 10000,
+      "timeline": "Instant to 5 days",
+      "empirical_finding": "Short 5-8 letter brandable .coms with vetted branding and payment-plan options",
+      "renewal_behavior": "Renews at standard .com rate after transfer"
+    },
+    {
+      "path": "Sedo (Global Aftermarket & Escrow)",
+      "typical_cost_usd_low": 500,
+      "typical_cost_usd_high": 25000,
+      "timeline": "1 to 14 days",
+      "empirical_finding": "49.7% of taken two-word .coms display an active sale offer; median ask $3,592",
+      "renewal_behavior": "Renews at standard .com rate after escrow transfer"
+    },
+    {
+      "path": "Drop Backorder (Dynadot)",
+      "typical_cost_usd_low": 24.99,
+      "typical_cost_usd_high": 79,
+      "timeline": "Months to never",
+      "empirical_finding": "76.3% of expiring .com/.net domains are renewed by existing holders",
+      "renewal_behavior": "Standard renewal if caught; auctions go higher"
+    }
+  ]
+}

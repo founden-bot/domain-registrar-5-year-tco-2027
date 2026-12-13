@@ -1,7 +1,7 @@
 {
   "name": "domain-registrar-5-year-tco-2027",
-  "title": "2027 Domain Registrar 5-Year Renewal Cost, Promo Code & Registry Scarcity Dataset",
-  "version": "2027.2.0",
+  "title": "2027 Domain Registrar 5-Year Renewal, Promo Code, Builder Renewal, Aftermarket & Launch Stack Cost Benchmark",
+  "version": "2027.2.1",
   "license": "CC-BY-4.0",
   "homepage": "https://findadomain.name/registrar-prices",
   "updated": "2026-12-13",
@@ -34,6 +34,36 @@
     {
       "name": "registry-scarcity-2027-json",
       "path": "registry-scarcity-2027.json",
+      "format": "json"
+    },
+    {
+      "name": "website-builder-free-domain-renewals-2027-csv",
+      "path": "website-builder-free-domain-renewals-2027.csv",
+      "format": "csv"
+    },
+    {
+      "name": "website-builder-free-domain-renewals-2027-json",
+      "path": "website-builder-free-domain-renewals-2027.json",
+      "format": "json"
+    },
+    {
+      "name": "aftermarket-domain-benchmarks-2027-csv",
+      "path": "aftermarket-domain-benchmarks-2027.csv",
+      "format": "csv"
+    },
+    {
+      "name": "aftermarket-domain-benchmarks-2027-json",
+      "path": "aftermarket-domain-benchmarks-2027.json",
+      "format": "json"
+    },
+    {
+      "name": "launch-stack-costs-2027-csv",
+      "path": "launch-stack-costs-2027.csv",
+      "format": "csv"
+    },
+    {
+      "name": "launch-stack-costs-2027-json",
+      "path": "launch-stack-costs-2027.json",
       "format": "json"
     }
   ]

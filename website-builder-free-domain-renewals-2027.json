@@ -1,0 +1,128 @@
+{
+  "version": "2027.2",
+  "updated": "2026-12-13",
+  "license": "CC BY 4.0",
+  "source": "https://findadomain.name/website-builders-free-domain",
+  "rows": [
+    {
+      "builder": "Hostinger",
+      "plan": "Premium (48-mo term)",
+      "monthly_intro_usd": 1.99,
+      "term_months": 48,
+      "upfront_usd": 95.52,
+      "plan_renewal_monthly_usd": 10.99,
+      "free_domain_year1": "Yes (annual+)",
+      "com_renewal_usd": 19.99,
+      "whois_privacy": "Included",
+      "verified_date": "2026-12-08"
+    },
+    {
+      "builder": "WordPress.com",
+      "plan": "Personal (12-mo term)",
+      "monthly_intro_usd": 4,
+      "term_months": 12,
+      "upfront_usd": 48,
+      "plan_renewal_monthly_usd": 4,
+      "free_domain_year1": "Yes (annual+)",
+      "com_renewal_usd": 13,
+      "whois_privacy": "Included",
+      "verified_date": "2026-12-13"
+    },
+    {
+      "builder": "Framer",
+      "plan": "Basic (12-mo term)",
+      "monthly_intro_usd": 10,
+      "term_months": 12,
+      "upfront_usd": 120,
+      "plan_renewal_monthly_usd": 10,
+      "free_domain_year1": "Yes (via Hover on annual+)",
+      "com_renewal_usd": 19.99,
+      "whois_privacy": "Included via Hover",
+      "verified_date": "2026-12-13"
+    },
+    {
+      "builder": "Wix",
+      "plan": "Light (12-mo term)",
+      "monthly_intro_usd": 17,
+      "term_months": 12,
+      "upfront_usd": 204,
+      "plan_renewal_monthly_usd": null,
+      "free_domain_year1": "Yes (1-yr voucher on annual+)",
+      "com_renewal_usd": null,
+      "whois_privacy": "Billed separately",
+      "verified_date": "2026-12-13"
+    },
+    {
+      "builder": "Squarespace",
+      "plan": "Basic (12-mo term)",
+      "monthly_intro_usd": 19,
+      "term_months": 12,
+      "upfront_usd": 228,
+      "plan_renewal_monthly_usd": null,
+      "free_domain_year1": "Yes (annual only)",
+      "com_renewal_usd": 20,
+      "whois_privacy": "Included",
+      "verified_date": "2026-12-13"
+    },
+    {
+      "builder": "Bluehost",
+      "plan": "Starter (12-mo term)",
+      "monthly_intro_usd": 4.24,
+      "term_months": 12,
+      "upfront_usd": 50.88,
+      "plan_renewal_monthly_usd": 13.79,
+      "free_domain_year1": "Yes (annual+)",
+      "com_renewal_usd": 23.99,
+      "whois_privacy": "Varies by tier",
+      "verified_date": "2026-11-27"
+    },
+    {
+      "builder": "DreamHost",
+      "plan": "Web Hosting Launch (12-mo)",
+      "monthly_intro_usd": 1.99,
+      "term_months": 12,
+      "upfront_usd": 23.88,
+      "plan_renewal_monthly_usd": 10.99,
+      "free_domain_year1": "Yes (annual+)",
+      "com_renewal_usd": null,
+      "whois_privacy": "Included",
+      "verified_date": "2026-11-27"
+    },
+    {
+      "builder": "SiteGround",
+      "plan": "StartUp (12-mo term)",
+      "monthly_intro_usd": 1.99,
+      "term_months": 12,
+      "upfront_usd": 23.88,
+      "plan_renewal_monthly_usd": 17.99,
+      "free_domain_year1": "Yes (.com/.org/.net)",
+      "com_renewal_usd": null,
+      "whois_privacy": "Varies",
+      "verified_date": "2026-11-27"
+    },
+    {
+      "builder": "IONOS",
+      "plan": "MyWebsite Now Starter",
+      "monthly_intro_usd": 6,
+      "term_months": 12,
+      "upfront_usd": 72,
+      "plan_renewal_monthly_usd": 14,
+      "free_domain_year1": "Yes (all plans)",
+      "com_renewal_usd": null,
+      "whois_privacy": "Included",
+      "verified_date": "2026-11-27"
+    },
+    {
+      "builder": "Strikingly",
+      "plan": "Pro (12-mo term)",
+      "monthly_intro_usd": 16,
+      "term_months": 12,
+      "upfront_usd": 192,
+      "plan_renewal_monthly_usd": null,
+      "free_domain_year1": "Yes (annual Pro)",
+      "com_renewal_usd": 24.95,
+      "whois_privacy": "Included",
+      "verified_date": "2026-11-27"
+    }
+  ]
+}

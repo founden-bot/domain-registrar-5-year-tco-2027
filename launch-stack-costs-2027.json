@@ -1,0 +1,118 @@
+{
+  "version": "2027.2",
+  "updated": "2026-12-13",
+  "license": "CC BY 4.0",
+  "source": "https://findadomain.name/blog/january-2027-startup-day-one-launch-stack-cost-guide",
+  "rows": [
+    {
+      "profile": "Lean Solo SaaS / Creator",
+      "layer": "Domain (.com)",
+      "provider_examples": "Namecheap NEWCOM648 / Spaceship / Dynadot",
+      "year1_usd_low": 6.48,
+      "year1_usd_high": 10.99,
+      "year2_annual_usd_low": 10.88,
+      "year2_annual_usd_high": 16.98,
+      "notes": "Transfer after 60 days to avoid high Year-2 renewals"
+    },
+    {
+      "profile": "Lean Solo SaaS / Creator",
+      "layer": "Hosting / Website",
+      "provider_examples": "Hostinger / WordPress.com",
+      "year1_usd_low": 24,
+      "year1_usd_high": 48,
+      "year2_annual_usd_low": 48,
+      "year2_annual_usd_high": 132,
+      "notes": "Intro multi-year rates jump at renewal on shared hosts"
+    },
+    {
+      "profile": "Lean Solo SaaS / Creator",
+      "layer": "Custom Business Email",
+      "provider_examples": "Fastmail",
+      "year1_usd_low": 36,
+      "year1_usd_high": 60,
+      "year2_annual_usd_low": 36,
+      "year2_annual_usd_high": 60,
+      "notes": "Configure SPF, DKIM, DMARC on Day 1"
+    },
+    {
+      "profile": "Lean Solo SaaS / Creator",
+      "layer": "US LLC + Registered Agent",
+      "provider_examples": "DIY / Tailor Brands / CorpNet",
+      "year1_usd_low": 100,
+      "year1_usd_high": 300,
+      "year2_annual_usd_low": 50,
+      "year2_annual_usd_high": 200,
+      "notes": "Includes state filing fee (varies by US state)"
+    },
+    {
+      "profile": "High-Performance WordPress / Agency",
+      "layer": "Domain (.com)",
+      "provider_examples": "Spaceship / Dynadot",
+      "year1_usd_low": 9.68,
+      "year1_usd_high": 10.99,
+      "year2_annual_usd_low": 10.88,
+      "year2_annual_usd_high": 11,
+      "notes": "Lowest 5-year renewal hold cost"
+    },
+    {
+      "profile": "High-Performance WordPress / Agency",
+      "layer": "Managed Hosting",
+      "provider_examples": "Kinsta Managed WordPress",
+      "year1_usd_low": 350,
+      "year1_usd_high": 420,
+      "year2_annual_usd_low": 350,
+      "year2_annual_usd_high": 420,
+      "notes": "Google Cloud infrastructure, daily backups, staging"
+    },
+    {
+      "profile": "High-Performance WordPress / Agency",
+      "layer": "Custom Business Email",
+      "provider_examples": "Google Workspace",
+      "year1_usd_low": 84,
+      "year1_usd_high": 100,
+      "year2_annual_usd_low": 84,
+      "year2_annual_usd_high": 100,
+      "notes": "Per user seat, includes Calendar and Drive"
+    },
+    {
+      "profile": "High-Performance WordPress / Agency",
+      "layer": "US LLC + Virtual Address",
+      "provider_examples": "Firstbase / CorpNet + Traveling Mailbox",
+      "year1_usd_low": 380,
+      "year1_usd_high": 700,
+      "year2_annual_usd_low": 250,
+      "year2_annual_usd_high": 450,
+      "notes": "Keeps personal address off public state records"
+    },
+    {
+      "profile": "Funded US LLC Startup",
+      "layer": "Domain (.ai 2-yr min)",
+      "provider_examples": "Spaceship / Porkbun",
+      "year1_usd_low": 159.96,
+      "year1_usd_high": 165.4,
+      "year2_annual_usd_low": 0,
+      "year2_annual_usd_high": 0,
+      "notes": "Billed every 2 years ($479.88 over 6 years at Spaceship)"
+    },
+    {
+      "profile": "Funded US LLC Startup",
+      "layer": "Hosting + Email (2 seats)",
+      "provider_examples": "Kinsta + Google Workspace",
+      "year1_usd_low": 518,
+      "year1_usd_high": 708,
+      "year2_annual_usd_low": 518,
+      "year2_annual_usd_high": 708,
+      "notes": "Production managed hosting + team workspace"
+    },
+    {
+      "profile": "Funded US LLC Startup",
+      "layer": "US LLC + Virtual Mailbox + Accounting/Payroll",
+      "provider_examples": "Firstbase / StartFleet + Traveling Mailbox + FreshBooks / OnPay",
+      "year1_usd_low": 800,
+      "year1_usd_high": 1300,
+      "year2_annual_usd_low": 600,
+      "year2_annual_usd_high": 1100,
+      "notes": "USPTO trademark filing adds $350/class base fee"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+path,typical_cost_usd_low,typical_cost_usd_high,timeline,empirical_finding,renewal_behavior
+Standard Registration,6.48,89.98,Minutes,61.0% of random two-word .coms and 99.7% of alt-TLDs for taken .coms are unregistered,Standard registrar renewal ($10.88-$80/yr)
+Atom (Curated Brandables),1500,10000,Instant to 5 days,Short 5-8 letter brandable .coms with vetted branding and payment-plan options,Renews at standard .com rate after transfer
+Sedo (Global Aftermarket & Escrow),500,25000,1 to 14 days,"49.7% of taken two-word .coms display an active sale offer; median ask $3,592",Renews at standard .com rate after escrow transfer
+Drop Backorder (Dynadot),24.99,79,Months to never,76.3% of expiring .com/.net domains are renewed by existing holders,Standard renewal if caught; auctions go higher

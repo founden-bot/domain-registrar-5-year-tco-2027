@@ -1,0 +1,12 @@
+profile,layer,provider_examples,year1_usd_low,year1_usd_high,year2_annual_usd_low,year2_annual_usd_high,notes
+Lean Solo SaaS / Creator,Domain (.com),Namecheap NEWCOM648 / Spaceship / Dynadot,6.48,10.99,10.88,16.98,Transfer after 60 days to avoid high Year-2 renewals
+Lean Solo SaaS / Creator,Hosting / Website,Hostinger / WordPress.com,24,48,48,132,Intro multi-year rates jump at renewal on shared hosts
+Lean Solo SaaS / Creator,Custom Business Email,Fastmail,36,60,36,60,"Configure SPF, DKIM, DMARC on Day 1"
+Lean Solo SaaS / Creator,US LLC + Registered Agent,DIY / Tailor Brands / CorpNet,100,300,50,200,Includes state filing fee (varies by US state)
+High-Performance WordPress / Agency,Domain (.com),Spaceship / Dynadot,9.68,10.99,10.88,11,Lowest 5-year renewal hold cost
+High-Performance WordPress / Agency,Managed Hosting,Kinsta Managed WordPress,350,420,350,420,"Google Cloud infrastructure, daily backups, staging"
+High-Performance WordPress / Agency,Custom Business Email,Google Workspace,84,100,84,100,"Per user seat, includes Calendar and Drive"
+High-Performance WordPress / Agency,US LLC + Virtual Address,Firstbase / CorpNet + Traveling Mailbox,380,700,250,450,Keeps personal address off public state records
+Funded US LLC Startup,Domain (.ai 2-yr min),Spaceship / Porkbun,159.96,165.4,0,0,Billed every 2 years ($479.88 over 6 years at Spaceship)
+Funded US LLC Startup,Hosting + Email (2 seats),Kinsta + Google Workspace,518,708,518,708,Production managed hosting + team workspace
+Funded US LLC Startup,US LLC + Virtual Mailbox + Accounting/Payroll,Firstbase / StartFleet + Traveling Mailbox + FreshBooks / OnPay,800,1300,600,1100,USPTO trademark filing adds $350/class base fee
