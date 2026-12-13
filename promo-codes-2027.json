@@ -1,0 +1,206 @@
+{
+  "version": "2027.2",
+  "updated": "2026-12-13",
+  "license": "CC BY 4.0",
+  "source": "https://findadomain.name/blog/namecheap-promo-codes-and-2027-domain-deals",
+  "rows": [
+    {
+      "tld": "com",
+      "min_years": 1,
+      "registrar": "Namecheap",
+      "promo_code": "NEWCOM648",
+      "promo_year1_usd": 6.48,
+      "standard_year1_usd": 12.08,
+      "renewal_usd": 16.98,
+      "five_year_total_usd": 87.2,
+      "notes": "Ongoing general sale (Impact deal 219457, verified 2026-12-06); sign-in required at checkout; excludes premiums"
+    },
+    {
+      "tld": "com",
+      "min_years": 1,
+      "registrar": "Spaceship",
+      "promo_code": "",
+      "promo_year1_usd": 9.68,
+      "standard_year1_usd": 9.68,
+      "renewal_usd": 10.88,
+      "five_year_total_usd": 53.2,
+      "notes": "Lowest verified 5-year .com total including ICANN fee; free WHOIS privacy"
+    },
+    {
+      "tld": "com",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "promo_code": "",
+      "promo_year1_usd": 10.99,
+      "standard_year1_usd": 10.99,
+      "renewal_usd": 11,
+      "five_year_total_usd": 58.1,
+      "notes": "Flat-rate pricing with free WHOIS privacy"
+    },
+    {
+      "tld": "com",
+      "min_years": 1,
+      "registrar": "Cloudflare Registrar",
+      "promo_code": "",
+      "promo_year1_usd": 11.17,
+      "standard_year1_usd": 11.17,
+      "renewal_usd": 11.17,
+      "five_year_total_usd": 55.85,
+      "notes": "At-cost registry wholesale + ICANN fee; requires Cloudflare nameservers"
+    },
+    {
+      "tld": "com",
+      "min_years": 1,
+      "registrar": "Porkbun",
+      "promo_code": "",
+      "promo_year1_usd": 11.06,
+      "standard_year1_usd": 11.06,
+      "renewal_usd": 11.06,
+      "five_year_total_usd": 59.05,
+      "notes": "Flat-margin retail benchmark with free WHOIS privacy"
+    },
+    {
+      "tld": "com",
+      "min_years": 1,
+      "registrar": "IONOS",
+      "promo_code": "Intro promo",
+      "promo_year1_usd": 1,
+      "standard_year1_usd": 17,
+      "renewal_usd": 17,
+      "five_year_total_usd": 69,
+      "notes": "Year-1 teaser rate; renews at standard retail in Year 2+"
+    },
+    {
+      "tld": "com",
+      "min_years": 1,
+      "registrar": "GoDaddy",
+      "promo_code": "",
+      "promo_year1_usd": 11.99,
+      "standard_year1_usd": 11.99,
+      "renewal_usd": 22.19,
+      "five_year_total_usd": 100.75,
+      "notes": "Highest 5-year renewal spread among major US registrars"
+    },
+    {
+      "tld": "ai",
+      "min_years": 2,
+      "registrar": "Spaceship",
+      "promo_code": "",
+      "promo_year1_usd": 79.98,
+      "standard_year1_usd": 79.98,
+      "renewal_usd": 79.98,
+      "five_year_total_usd": 479.88,
+      "notes": "Mandatory 2-year registry billing blocks; 6-year billed total shown"
+    },
+    {
+      "tld": "ai",
+      "min_years": 2,
+      "registrar": "Porkbun",
+      "promo_code": "",
+      "promo_year1_usd": 82.7,
+      "standard_year1_usd": 82.7,
+      "renewal_usd": 82.7,
+      "five_year_total_usd": 496.2,
+      "notes": "Mandatory 2-year registry billing blocks; 6-year billed total shown"
+    },
+    {
+      "tld": "ai",
+      "min_years": 2,
+      "registrar": "Namecheap",
+      "promo_code": "",
+      "promo_year1_usd": 89.98,
+      "standard_year1_usd": 89.98,
+      "renewal_usd": 114.98,
+      "five_year_total_usd": 639.88,
+      "notes": "Mandatory 2-year registry billing blocks; 6-year billed total shown"
+    },
+    {
+      "tld": "ai",
+      "min_years": 2,
+      "registrar": "GoDaddy",
+      "promo_code": "",
+      "promo_year1_usd": 105.19,
+      "standard_year1_usd": 105.19,
+      "renewal_usd": 160.19,
+      "five_year_total_usd": 911.14,
+      "notes": "Mandatory 2-year registry billing blocks; 6-year billed total shown"
+    },
+    {
+      "tld": "io",
+      "min_years": 1,
+      "registrar": "Porkbun",
+      "promo_code": "",
+      "promo_year1_usd": 47.06,
+      "standard_year1_usd": 47.06,
+      "renewal_usd": 47.06,
+      "five_year_total_usd": 235.32,
+      "notes": "Flat-margin 5-year .io benchmark"
+    },
+    {
+      "tld": "io",
+      "min_years": 1,
+      "registrar": "Spaceship",
+      "promo_code": "",
+      "promo_year1_usd": 41.98,
+      "standard_year1_usd": 41.98,
+      "renewal_usd": 49.25,
+      "five_year_total_usd": 238.98,
+      "notes": "Low Year-1 and competitive 5-year .io renewal"
+    },
+    {
+      "tld": "io",
+      "min_years": 1,
+      "registrar": "Namecheap",
+      "promo_code": "",
+      "promo_year1_usd": 45.98,
+      "standard_year1_usd": 45.98,
+      "renewal_usd": 71.98,
+      "five_year_total_usd": 333.9,
+      "notes": "Higher Year 2+ renewal gap"
+    },
+    {
+      "tld": "io",
+      "min_years": 1,
+      "registrar": "GoDaddy",
+      "promo_code": "",
+      "promo_year1_usd": 49.99,
+      "standard_year1_usd": 49.99,
+      "renewal_usd": 92.74,
+      "five_year_total_usd": 420.95,
+      "notes": "High multi-year renewal spread"
+    },
+    {
+      "tld": "co",
+      "min_years": 1,
+      "registrar": "Spaceship",
+      "promo_code": "",
+      "promo_year1_usd": 11.98,
+      "standard_year1_usd": 11.98,
+      "renewal_usd": 31.94,
+      "five_year_total_usd": 139.73,
+      "notes": "Lowest 5-year .co total"
+    },
+    {
+      "tld": "dev",
+      "min_years": 1,
+      "registrar": "Spaceship",
+      "promo_code": "",
+      "promo_year1_usd": 10.98,
+      "standard_year1_usd": 10.98,
+      "renewal_usd": 11.99,
+      "five_year_total_usd": 58.96,
+      "notes": "HSTS HTTPS required by Google Registry"
+    },
+    {
+      "tld": "app",
+      "min_years": 1,
+      "registrar": "Spaceship",
+      "promo_code": "",
+      "promo_year1_usd": 12.98,
+      "standard_year1_usd": 12.98,
+      "renewal_usd": 13.57,
+      "five_year_total_usd": 67.24,
+      "notes": "HSTS HTTPS required by Google Registry"
+    }
+  ]
+}
