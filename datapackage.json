@@ -1,27 +1,40 @@
 {
   "name": "domain-registrar-5-year-tco-2027",
-  "title": "2027 Domain Registrar 5-Year Renewal Cost & TCO Dataset",
-  "version": "2027.1",
+  "title": "2027 Domain Registrar 5-Year Renewal Cost, Promo Code & Registry Scarcity Dataset",
+  "version": "2027.2.0",
+  "license": "CC-BY-4.0",
   "homepage": "https://findadomain.name/registrar-prices",
-  "licenses": [
-    {
-      "name": "CC-BY-4.0",
-      "path": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "Creative Commons Attribution 4.0"
-    }
-  ],
+  "updated": "2026-12-13",
   "resources": [
     {
       "name": "registrar-tco-2027-csv",
       "path": "registrar-tco-2027.csv",
-      "format": "csv",
-      "mediatype": "text/csv"
+      "format": "csv"
     },
     {
       "name": "registrar-tco-2027-json",
       "path": "registrar-tco-2027.json",
-      "format": "json",
-      "mediatype": "application/json"
+      "format": "json"
+    },
+    {
+      "name": "promo-codes-2027-csv",
+      "path": "promo-codes-2027.csv",
+      "format": "csv"
+    },
+    {
+      "name": "promo-codes-2027-json",
+      "path": "promo-codes-2027.json",
+      "format": "json"
+    },
+    {
+      "name": "registry-scarcity-2027-csv",
+      "path": "registry-scarcity-2027.csv",
+      "format": "csv"
+    },
+    {
+      "name": "registry-scarcity-2027-json",
+      "path": "registry-scarcity-2027.json",
+      "format": "json"
     }
   ]
 }
