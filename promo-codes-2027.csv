@@ -1,0 +1,19 @@
+tld,min_years,registrar,promo_code,promo_year1_usd,standard_year1_usd,renewal_usd,five_year_total_usd,notes
+com,1,Namecheap,NEWCOM648,6.48,12.08,16.98,87.2,"Ongoing general sale (Impact deal 219457, verified 2026-12-06); sign-in required at checkout; excludes premiums"
+com,1,Spaceship,,9.68,9.68,10.88,53.2,Lowest verified 5-year .com total including ICANN fee; free WHOIS privacy
+com,1,Dynadot,,10.99,10.99,11,58.1,Flat-rate pricing with free WHOIS privacy
+com,1,Cloudflare Registrar,,11.17,11.17,11.17,55.85,At-cost registry wholesale + ICANN fee; requires Cloudflare nameservers
+com,1,Porkbun,,11.06,11.06,11.06,59.05,Flat-margin retail benchmark with free WHOIS privacy
+com,1,IONOS,Intro promo,1,17,17,69,Year-1 teaser rate; renews at standard retail in Year 2+
+com,1,GoDaddy,,11.99,11.99,22.19,100.75,Highest 5-year renewal spread among major US registrars
+ai,2,Spaceship,,79.98,79.98,79.98,479.88,Mandatory 2-year registry billing blocks; 6-year billed total shown
+ai,2,Porkbun,,82.7,82.7,82.7,496.2,Mandatory 2-year registry billing blocks; 6-year billed total shown
+ai,2,Namecheap,,89.98,89.98,114.98,639.88,Mandatory 2-year registry billing blocks; 6-year billed total shown
+ai,2,GoDaddy,,105.19,105.19,160.19,911.14,Mandatory 2-year registry billing blocks; 6-year billed total shown
+io,1,Porkbun,,47.06,47.06,47.06,235.32,Flat-margin 5-year .io benchmark
+io,1,Spaceship,,41.98,41.98,49.25,238.98,Low Year-1 and competitive 5-year .io renewal
+io,1,Namecheap,,45.98,45.98,71.98,333.9,Higher Year 2+ renewal gap
+io,1,GoDaddy,,49.99,49.99,92.74,420.95,High multi-year renewal spread
+co,1,Spaceship,,11.98,11.98,31.94,139.73,Lowest 5-year .co total
+dev,1,Spaceship,,10.98,10.98,11.99,58.96,HSTS HTTPS required by Google Registry
+app,1,Spaceship,,12.98,12.98,13.57,67.24,HSTS HTTPS required by Google Registry
