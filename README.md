@@ -12,9 +12,11 @@ Open, reproducible benchmark dataset published by **Findadomain.name** covering:
 - **Buying a Taken Domain (Sedo vs Atom vs Standard):** https://findadomain.name/blog/buying-a-premium-domain-sedo-atom-vs-standard-registration-2027
 - **Website Builders Free-Domain Year-2 Renewals:** https://findadomain.name/website-builders-free-domain
 - **Live Domain Availability & USPTO Trademark Finder:** https://findadomain.name/
-- **Remote MCP Server (ChatGPT, Claude, Codex & AI Agents, No Auth):** https://findadomain.name/api/mcp
+- **Remote MCP Server (ChatGPT, Claude, Cursor, Codex & AI Agents, No Auth):** https://findadomain.name/api/mcp (Docs & one-click setup: https://findadomain.name/mcp | Claude Connector: https://claude.ai/directory/findadomain)
+- **Live Registry Scarcity Datasets:** https://findadomain.name/data/domain-name-taken (24,000 checks) | https://findadomain.name/data/domain-extensions-taken (72 extensions) | https://findadomain.name/short-ai-domains (4- & 5-letter .ai)
+- **Free iPhone App (App Store):** https://apps.apple.com/us/app/business-name-generator-com/id6851240009 (Web overview: https://findadomain.name/iphone-app)
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
-- **Updated:** 2026-12-13 (v2027.2.1)
+- **Updated:** 2026-12-25 (v2027.2.2)
 
 ## 1. Headline 2027 5-Year TCO & Promo Summary (USD, ICANN Fees Included)
 
