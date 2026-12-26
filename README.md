@@ -9,7 +9,7 @@ Open, reproducible benchmark dataset published by **Findadomain.name** covering:
 - **Machine-Readable Live Pricing & Readiness Feeds (CC BY 4.0, JSON/NDJSON/CSV/Markdown):** https://findadomain.name/domain-pricing-feed (`https://findadomain.name/feeds/index.json`, `/feeds/domain-pricing.json`, `/feeds/domain-pricing.md`, `/feeds/tld-availability.json`, `/feeds/brand-readiness-platforms.json`)
 - **Instant Brand-Name Readiness Pack (Free live preview; $14 full 12-handle, EUIPO/USPTO & DNS Launch Kit):** https://findadomain.name/brand-readiness
 - **Domain & Brand Monitor Pro (Free live RDAP lookup; $9/mo or $79/yr daily drop monitoring for 25 domains + unlimited Readiness Packs):** https://findadomain.name/domain-monitor
-- **2027 Domain Transfer & Renewal Deals (EN / DE / ES / FR):** https://findadomain.name/domain-transfer-deals | https://findadomain.name/promos/ionos | https://findadomain.name/de/domain-preise-gutschein | https://findadomain.name/es/codigos-promocionales-dominios | https://findadomain.name/fr/codes-promo-nom-de-domaine
+- **2027 Domain Transfer & Renewal Deals (EN / DE / ES / FR):** https://findadomain.name/domain-transfer-deals | https://findadomain.name/promo-codes/ionos | https://findadomain.name/de/domain-preise-gutschein | https://findadomain.name/es/codigos-promocionales-dominios | https://findadomain.name/fr/codes-promo-nom-de-domaine
 - **Live 5-Year Registrar Comparator:** https://findadomain.name/registrar-prices
 - **2027 Promo Codes & Renewal Math Guide:** https://findadomain.name/blog/namecheap-promo-codes-and-2027-domain-deals
 - **January 2027 Startup Day-1 Launch Stack Guide:** https://findadomain.name/blog/january-2027-startup-day-one-launch-stack-cost-guide
