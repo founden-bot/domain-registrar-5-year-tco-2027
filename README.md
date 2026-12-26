@@ -13,6 +13,8 @@ Open, reproducible benchmark dataset published by **Findadomain.name** covering:
 - **2027 Domain Renewal Inflation & Markup Index (Zenodo DOI `10.5281/zenodo.25655168`):** https://findadomain.name/domain-renewal-index?utm_source=github | Zenodo paper & dataset: https://doi.org/10.5281/zenodo.25655168 | Live API: `https://findadomain.name/api/renewal-index?format=csv` & `?format=json`
 - **2027 New Year Domain Deals & Verified January Promo Codes:** https://findadomain.name/new-year-domain-deals?utm_source=github
 - **Portuguese & Dutch 2027 Domain Promo Hubs:** https://findadomain.name/pt/codigos-promocionais-dominios | https://findadomain.name/nl/domeinnaam-prijzen-kortingscode
+- **Audience Launch Stacks (Non-US Founders, AI Startups, Ecommerce, Agencies):** https://findadomain.name/for/non-us-founders?utm_source=github | https://findadomain.name/for/ai-startups?utm_source=github | https://findadomain.name/for/ecommerce-brands?utm_source=github | https://findadomain.name/for/agencies-and-portfolios?utm_source=github
+- **Free Browser-Filled Domain IP Assignment, LLC Outline & DNS Handover Templates:** https://findadomain.name/templates/domain-and-business-launch?utm_source=github
 - **Live 5-Year Registrar Comparator:** https://findadomain.name/registrar-prices
 - **2027 Promo Codes & Renewal Math Guide:** https://findadomain.name/blog/namecheap-promo-codes-and-2027-domain-deals
 - **January 2027 Startup Day-1 Launch Stack Guide:** https://findadomain.name/blog/january-2027-startup-day-one-launch-stack-cost-guide
