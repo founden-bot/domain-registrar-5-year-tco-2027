@@ -15,6 +15,7 @@ Open, reproducible benchmark dataset published by **Findadomain.name** covering:
 - **Portuguese & Dutch 2027 Domain Promo Hubs:** https://findadomain.name/pt/codigos-promocionais-dominios | https://findadomain.name/nl/domeinnaam-prijzen-kortingscode
 - **Audience Launch Stacks (Non-US Founders, AI Startups, Ecommerce, Agencies):** https://findadomain.name/for/non-us-founders?utm_source=github | https://findadomain.name/for/ai-startups?utm_source=github | https://findadomain.name/for/ecommerce-brands?utm_source=github | https://findadomain.name/for/agencies-and-portfolios?utm_source=github
 - **Free Browser-Filled Domain IP Assignment, LLC Outline & DNS Handover Templates:** https://findadomain.name/templates/domain-and-business-launch?utm_source=github
+- **Live 2027 Domain Registrar Price & Expiring Promo Tracker + OpenAPI 3.1 Spec:** https://findadomain.name/live-domain-price-tracker?utm_source=github | `https://findadomain.name/openapi.json`
 - **Live 5-Year Registrar Comparator:** https://findadomain.name/registrar-prices
 - **2027 Promo Codes & Renewal Math Guide:** https://findadomain.name/blog/namecheap-promo-codes-and-2027-domain-deals
 - **January 2027 Startup Day-1 Launch Stack Guide:** https://findadomain.name/blog/january-2027-startup-day-one-launch-stack-cost-guide
