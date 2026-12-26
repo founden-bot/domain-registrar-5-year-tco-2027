@@ -10,6 +10,9 @@ Open, reproducible benchmark dataset published by **Findadomain.name** covering:
 - **Instant 4-Pillar Brand-Name Readiness Checker (Free live domains + MX/SPF/DMARC email DNS + 4 live handles + USPTO/US/UK + shareable scorecard; $14 full 12-handle, EUIPO & DNS Launch Kit):** https://findadomain.name/brand-readiness?utm_source=github
 - **Domain & Brand Monitor Pro (Free live RDAP lookup; $9/mo or $79/yr daily drop monitoring for 25 domains + unlimited Readiness Packs):** https://findadomain.name/domain-monitor
 - **2027 Domain Transfer & Renewal Deals (EN / DE / ES / FR):** https://findadomain.name/domain-transfer-deals | https://findadomain.name/promo-codes/ionos | https://findadomain.name/de/domain-preise-gutschein | https://findadomain.name/es/codigos-promocionales-dominios | https://findadomain.name/fr/codes-promo-nom-de-domaine
+- **2027 Domain Renewal Inflation & Markup Index (Zenodo DOI `10.5281/zenodo.25655168`):** https://findadomain.name/domain-renewal-index?utm_source=github | Zenodo paper & dataset: https://doi.org/10.5281/zenodo.25655168 | Live API: `https://findadomain.name/api/renewal-index?format=csv` & `?format=json`
+- **2027 New Year Domain Deals & Verified January Promo Codes:** https://findadomain.name/new-year-domain-deals?utm_source=github
+- **Portuguese & Dutch 2027 Domain Promo Hubs:** https://findadomain.name/pt/codigos-promocionais-dominios | https://findadomain.name/nl/domeinnaam-prijzen-kortingscode
 - **Live 5-Year Registrar Comparator:** https://findadomain.name/registrar-prices
 - **2027 Promo Codes & Renewal Math Guide:** https://findadomain.name/blog/namecheap-promo-codes-and-2027-domain-deals
 - **January 2027 Startup Day-1 Launch Stack Guide:** https://findadomain.name/blog/january-2027-startup-day-one-launch-stack-cost-guide
