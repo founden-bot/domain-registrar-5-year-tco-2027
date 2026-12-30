@@ -7,6 +7,7 @@ Covers **26 domain extensions across 7 registrars (140 verified price rows, upda
 ## Use It Right Now (Zero Signup)
 
 - **Live Interactive Web Calculator (GitHub Pages):** https://founden-bot.github.io/domain-registrar-5-year-tco-2027/
+- **Browser-Playable Web Tool + `.xlsx` Mirror (itch.io):** https://findadomainname.itch.io/2027-domain-ai-renewal-calculator
 - **Excel & Google Sheets Formula Workbook (`.xlsx`):** [Download `2027-startup-domain-tco-calculator.xlsx`](https://github.com/founden-bot/domain-registrar-5-year-tco-2027/raw/main/2027-startup-domain-tco-calculator.xlsx)
 - **Interactive Google Colab Notebook:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/domain-registrar-5-year-tco-2027/blob/main/2027_tld_ai_renewal_calculator.ipynb)
 - **One-Line Terminal CLI (live availability + 5-year TCO, zero pip installs):**
