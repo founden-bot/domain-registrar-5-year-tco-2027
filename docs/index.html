@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2027 Domain &amp; .ai Renewal-Cost Calculator and Promo Tracker | Findadomain.name</title>
+  <meta name="description" content="Free interactive 2027 TLD and .ai 2-year renewal cost calculator, verified promo tracker, and live domain availability checker across 26 extensions and 7 registrars. No signup." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0f172a;
+      --accent-soft: #f1f5f9;
+      --ok-bg: #ecfdf5;
+      --ok-ink: #065f46;
+      --warn-bg: #fffbeb;
+      --warn-ink: #92400e;
+      --bad-bg: #fef2f2;
+      --bad-ink: #991b1b;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; background: var(--bg); color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5; -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 20px 16px 56px; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 24px;
+    }
+    .brand { font-weight: 700; font-size: 15px; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+    .brand-dot { width: 10px; height: 10px; border-radius: 3px; background: var(--ink); display: inline-block; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--ink); text-decoration: underline; }
+    h1 { font-size: clamp(24px, 4vw, 34px); line-height: 1.18; letter-spacing: -0.02em; margin: 0 0 10px; }
+    .lead { color: var(--muted); font-size: 15px; max-width: 68ch; margin: 0 0 22px; }
+    .card {
+      background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; margin-bottom: 20px;
+    }
+    .card-soft { background: var(--surface); }
+    h2 { font-size: 19px; margin: 0 0 8px; letter-spacing: -0.01em; }
+    .sub { color: var(--muted); font-size: 13.5px; margin: 0 0 16px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-bottom: 16px; }
+    label.field { display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+    input[type="text"], input[type="number"], select {
+      border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; font-size: 14px;
+      color: var(--ink); background: var(--bg); min-height: 40px;
+    }
+    input[type="text"]:focus, input[type="number"]:focus, select:focus {
+      outline: 2px solid var(--ink); outline-offset: 1px;
+    }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 9px 15px; border-radius: 10px; font-size: 13.5px; font-weight: 600;
+      text-decoration: none; cursor: pointer; border: 1px solid var(--ink);
+      background: var(--ink); color: #fff; min-height: 40px; white-space: nowrap;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-ghost { background: var(--bg); color: var(--ink); border-color: var(--border); }
+    .btn-ghost:hover { background: var(--surface); border-color: var(--ink); }
+    .btn-sm { padding: 6px 11px; font-size: 12.5px; min-height: 32px; border-radius: 8px; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tld-chip {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 11px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--bg); font-size: 13px; font-weight: 600;
+      cursor: pointer; user-select: none; color: var(--ink);
+    }
+    .tld-chip.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .tld-chip input { display: none; }
+    .toggle-row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin: 10px 0 16px; font-size: 13.5px; }
+    .toggle-row label { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; font-weight: 500; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .kpi { border: 1px solid var(--border); border-radius: 12px; padding: 13px 15px; background: var(--surface); }
+    .kpi-label { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .kpi-val { font-size: 22px; font-weight: 700; margin-top: 3px; letter-spacing: -0.02em; }
+    .kpi-note { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 580px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    th { background: var(--surface); font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    tr:last-child td { border-bottom: 0; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+    .badge-ok { background: var(--ok-bg); color: var(--ok-ink); }
+    .badge-warn { background: var(--warn-bg); color: var(--warn-ink); }
+    .badge-bad { background: var(--bad-bg); color: var(--bad-ink); }
+    .callout {
+      border: 1px solid var(--border); background: var(--warn-bg); color: var(--warn-ink);
+      border-radius: 12px; padding: 11px 14px; font-size: 13px; margin-bottom: 14px;
+    }
+    .disclosure { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
+    .avail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 14px; }
+    .avail-card {
+      border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+      display: flex; flex-direction: column; gap: 6px; background: var(--bg);
+    }
+    .avail-dom { font-weight: 700; font-size: 15px; word-break: break-all; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; }
+    code { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 2px 6px; font-size: 12.5px; }
+    footer { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--muted); }
+    footer a { color: var(--ink); }
+    @media (max-width: 520px) {
+      .card { padding: 15px; }
+      .controls > * { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://findadomain.name/?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Findadomain.name | 2027 Domain Cost Utility
+      </a>
+      <nav class="nav-links" aria-label="Live Findadomain.name tools">
+        <a href="https://findadomain.name/registrar-prices?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">Registrar Prices</a>
+        <a href="https://findadomain.name/new-year-domain-deals?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">Jan 2027 Deals</a>
+        <a href="https://findadomain.name/domain-transfer-deals?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">Transfer Deals</a>
+        <a href="https://findadomain.name/available-ai-domains?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">Free .ai Names</a>
+        <a href="https://github.com/founden-bot/domain-registrar-5-year-tco-2027" target="_blank" rel="noopener">GitHub Dataset</a>
+      </nav>
+    </header>
+
+    <h1>2027 Domain &amp; .ai Renewal-Cost Calculator</h1>
+    <p class="lead">
+      Compare real 1-to-10-year renewal totals across 26 domain extensions and 7 registrars, check live domain availability,
+      and spot Year-2 promo traps before checkout. Built on Findadomain.name's open CC BY 4.0 pricing feed (verified 2026-12-29, ICANN fee included).
+    </p>
+
+    <!-- 1. Live Availability + Instant 5-Yr Price Check -->
+    <section class="card" aria-labelledby="avail-heading">
+      <h2 id="avail-heading">1. Live Domain Availability &amp; Instant 5-Year Price Check</h2>
+      <p class="sub">Enter a project or startup name to query Findadomain.name's public availability API across .com, .ai, .io, .co, .dev, and .app.</p>
+      <form id="avail-form" class="controls">
+        <label class="field" style="flex:1; min-width:200px;">
+          Project or brand name
+          <input id="name-input" type="text" placeholder="e.g. pulsegrid, voltstack, northbeam" value="" autocomplete="off" />
+        </label>
+        <button class="btn" type="submit" id="check-btn">Check Live Availability</button>
+        <a class="btn btn-ghost" href="https://findadomain.name/bulk-domain-search?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">Bulk Check 50+ Names</a>
+      </form>
+      <div id="avail-status" class="sub" style="margin-bottom:0;"></div>
+      <div id="avail-results" class="avail-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- 2. Portfolio & .ai 2-Year Renewal Calculator -->
+    <section class="card" aria-labelledby="calc-heading">
+      <h2 id="calc-heading">2. Interactive 2027 TLD &amp; .ai Portfolio Renewal Calculator</h2>
+      <p class="sub">Pick your extensions and ownership horizon. Because .ai uses mandatory 2-year registry billing blocks, a 5-year stay bills 6 years.</p>
+
+      <div class="pill-row" id="quick-tlds" role="group" aria-label="Quick extensions"></div>
+
+      <div class="controls">
+        <label class="field">
+          Add any of 26 extensions
+          <select id="extra-tld"></select>
+        </label>
+        <label class="field">
+          Ownership horizon (years)
+          <select id="horizon-select">
+            <option value="1">1 year</option>
+            <option value="2">2 years</option>
+            <option value="3">3 years</option>
+            <option value="5" selected>5 years (standard)</option>
+            <option value="6">6 years</option>
+            <option value="10">10 years</option>
+          </select>
+        </label>
+        <label class="field">
+          Domains per selected TLD
+          <input id="qty-input" type="number" min="1" max="100" value="1" style="width:110px;" />
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <label><input id="promo-toggle" type="checkbox" checked /> Apply verified Year-1 intro promos (1-domain new-customer cap respected)</label>
+        <span id="feed-badge" class="badge badge-ok">Data: 2026-12-29 verified</span>
+      </div>
+
+      <div id="ai-callout" class="callout" style="display:none;"></div>
+
+      <div class="kpi-grid" id="kpi-grid"></div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Registrar</th>
+              <th class="num">Initial Cash</th>
+              <th class="num">Ongoing Renewal / yr</th>
+              <th class="num" id="total-col-hdr">5-Yr Total</th>
+              <th class="num">vs Lowest</th>
+              <th>WHOIS</th>
+              <th>Compare &amp; Register</th>
+            </tr>
+          </thead>
+          <tbody id="calc-tbody"></tbody>
+        </table>
+      </div>
+      <p class="disclosure">
+        Some of the links on Findadomain.name are from our partners. We might earn a commission if you click one.
+      </p>
+    </section>
+
+    <!-- 3. Verified Jan 2027 Promo Codes & Renewal Traps -->
+    <section class="card" aria-labelledby="promo-heading">
+      <h2 id="promo-heading">3. Verified 2027 Promo Codes &amp; Renewal-Shock Watch</h2>
+      <p class="sub">Real conditions read directly on each registrar's site (verified Dec 26 to Dec 29, 2026). No dead coupon-site codes.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Registrar</th>
+              <th>Extension</th>
+              <th>Code / Offer</th>
+              <th class="num">Promo Yr 1</th>
+              <th class="num">Renewal / yr</th>
+              <th class="num">5-Yr Total</th>
+              <th>Terms &amp; Live Link</th>
+            </tr>
+          </thead>
+          <tbody id="promo-tbody"></tbody>
+        </table>
+      </div>
+      <div style="margin-top:14px; display:flex; flex-wrap:wrap; gap:10px;">
+        <a class="btn" href="https://findadomain.name/new-year-domain-deals?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">All 2027 New Year Domain Deals</a>
+        <a class="btn btn-ghost" href="https://findadomain.name/domain-transfer-deals?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">Transfer Before Renewal &amp; Save</a>
+        <a class="btn btn-ghost" href="https://findadomain.name/domain-renewal-index?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">Full 26-TLD Renewal Shock Index</a>
+      </div>
+    </section>
+
+    <!-- 4. Download / Run Anywhere -->
+    <section class="card card-soft" aria-labelledby="dl-heading">
+      <h2 id="dl-heading">4. Download Spreadsheet, Dataset, Colab Notebook, or Python CLI</h2>
+      <p class="sub">Use this calculator offline in Excel or Google Sheets, run it in Google Colab, or check domain TCO from your terminal with zero dependencies.</p>
+      <div class="dl-bar">
+        <a class="btn" href="https://github.com/founden-bot/domain-registrar-5-year-tco-2027/raw/main/2027-startup-domain-tco-calculator.xlsx">Download Excel / Google Sheets (.xlsx)</a>
+        <a class="btn btn-ghost" href="https://colab.research.google.com/github/founden-bot/domain-registrar-5-year-tco-2027/blob/main/2027_tld_ai_renewal_calculator.ipynb" target="_blank" rel="noopener">Open in Google Colab</a>
+        <a class="btn btn-ghost" href="https://findadomain.name/data/registrar-tco-2027.csv" target="_blank" rel="noopener">CSV Dataset (140 rows)</a>
+        <a class="btn btn-ghost" href="https://findadomain.name/data/registrar-tco-2027.json" target="_blank" rel="noopener">JSON Feed</a>
+        <a class="btn btn-ghost" href="https://github.com/founden-bot/domain-registrar-5-year-tco-2027/blob/main/domain_tco_2027.py" target="_blank" rel="noopener">Python CLI</a>
+      </div>
+      <p class="sub" style="margin-top:12px; margin-bottom:0;">
+        Terminal one-liner: <code>curl -sL https://raw.githubusercontent.com/founden-bot/domain-registrar-5-year-tco-2027/main/domain_tco_2027.py | python3 - --name acme --tlds com,ai,dev --years 5 --check-live</code>
+      </p>
+    </section>
+
+    <footer>
+      Published under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> by
+      <a href="https://findadomain.name/?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">Findadomain.name</a>.
+      Live MCP endpoint for AI coding assistants: <code>https://findadomain.name/api/mcp</code> (<a href="https://findadomain.name/mcp?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco" target="_blank" rel="noopener">setup guide</a>).
+    </footer>
+  </div>
+
+  <script>
+    const UTM = "utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco";
+    const FALLBACK_RECORDS = [{"tld":".com","category":"core","min_years":1,"registrar":"Spaceship","year1_usd":9.68,"promo_year1_usd":null,"renewal_usd":10.88,"renewal_shock_pct":12,"tco_3yr_usd":31.44,"tco_5yr_usd":53.2,"billed_years_for_5yr":5,"tco_10yr_usd":107.6,"transfer_to_spaceship_usd":10.38,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".com","category":"core","min_years":1,"registrar":"Dynadot","year1_usd":11.62,"promo_year1_usd":null,"renewal_usd":11.62,"renewal_shock_pct":0,"tco_3yr_usd":34.86,"tco_5yr_usd":58.1,"billed_years_for_5yr":5,"tco_10yr_usd":116.2,"transfer_to_spaceship_usd":10.38,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".com","category":"core","min_years":1,"registrar":"Namecheap","year1_usd":12.28,"promo_year1_usd":6.68,"renewal_usd":20.18,"renewal_shock_pct":202,"tco_3yr_usd":47.04,"tco_5yr_usd":87.4,"billed_years_for_5yr":5,"tco_10yr_usd":188.3,"transfer_to_spaceship_usd":10.38,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".com","category":"core","min_years":1,"registrar":"GoDaddy","year1_usd":11.99,"promo_year1_usd":null,"renewal_usd":22.19,"renewal_shock_pct":85,"tco_3yr_usd":56.37,"tco_5yr_usd":100.75,"billed_years_for_5yr":5,"tco_10yr_usd":211.7,"transfer_to_spaceship_usd":10.38,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".com","category":"core","min_years":1,"registrar":"IONOS","year1_usd":10,"promo_year1_usd":1,"renewal_usd":20,"renewal_shock_pct":1900,"tco_3yr_usd":41,"tco_5yr_usd":81,"billed_years_for_5yr":5,"tco_10yr_usd":181,"transfer_to_spaceship_usd":10.38,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".com","category":"core","min_years":1,"registrar":"Porkbun","year1_usd":11.81,"promo_year1_usd":null,"renewal_usd":11.81,"renewal_shock_pct":0,"tco_3yr_usd":35.43,"tco_5yr_usd":59.05,"billed_years_for_5yr":5,"tco_10yr_usd":118.1,"transfer_to_spaceship_usd":10.38,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".com","category":"core","min_years":1,"registrar":"Name.com","year1_usd":13.99,"promo_year1_usd":null,"renewal_usd":21.99,"renewal_shock_pct":57,"tco_3yr_usd":57.97,"tco_5yr_usd":101.95,"billed_years_for_5yr":5,"tco_10yr_usd":211.9,"transfer_to_spaceship_usd":10.38,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".ai","category":"startup","min_years":2,"registrar":"Spaceship","year1_usd":79.98,"promo_year1_usd":null,"renewal_usd":79.98,"renewal_shock_pct":0,"tco_3yr_usd":319.92,"tco_5yr_usd":479.88,"billed_years_for_5yr":6,"tco_10yr_usd":799.8,"transfer_to_spaceship_usd":159.96,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".ai","category":"startup","min_years":2,"registrar":"Dynadot","year1_usd":85.6,"promo_year1_usd":null,"renewal_usd":85.6,"renewal_shock_pct":0,"tco_3yr_usd":342.4,"tco_5yr_usd":513.6,"billed_years_for_5yr":6,"tco_10yr_usd":856,"transfer_to_spaceship_usd":159.96,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".ai","category":"startup","min_years":2,"registrar":"Namecheap","year1_usd":89.98,"promo_year1_usd":null,"renewal_usd":114.98,"renewal_shock_pct":28,"tco_3yr_usd":409.92,"tco_5yr_usd":639.88,"billed_years_for_5yr":6,"tco_10yr_usd":1099.8,"transfer_to_spaceship_usd":159.96,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".ai","category":"startup","min_years":2,"registrar":"GoDaddy","year1_usd":105.19,"promo_year1_usd":null,"renewal_usd":160.19,"renewal_shock_pct":52,"tco_3yr_usd":530.76,"tco_5yr_usd":851.14,"billed_years_for_5yr":6,"tco_10yr_usd":1491.9,"transfer_to_spaceship_usd":159.96,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".ai","category":"startup","min_years":2,"registrar":"IONOS","year1_usd":80,"promo_year1_usd":60,"renewal_usd":120,"renewal_shock_pct":100,"tco_3yr_usd":360,"tco_5yr_usd":600,"billed_years_for_5yr":6,"tco_10yr_usd":1080,"transfer_to_spaceship_usd":159.96,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".ai","category":"startup","min_years":2,"registrar":"Porkbun","year1_usd":82.7,"promo_year1_usd":null,"renewal_usd":82.7,"renewal_shock_pct":0,"tco_3yr_usd":330.8,"tco_5yr_usd":496.2,"billed_years_for_5yr":6,"tco_10yr_usd":827,"transfer_to_spaceship_usd":159.96,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".io","category":"startup","min_years":1,"registrar":"Spaceship","year1_usd":31.98,"promo_year1_usd":null,"renewal_usd":51.75,"renewal_shock_pct":62,"tco_3yr_usd":135.48,"tco_5yr_usd":238.98,"billed_years_for_5yr":5,"tco_10yr_usd":497.73,"transfer_to_spaceship_usd":51.75,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".io","category":"startup","min_years":1,"registrar":"Dynadot","year1_usd":28.89,"promo_year1_usd":null,"renewal_usd":53.5,"renewal_shock_pct":85,"tco_3yr_usd":135.89,"tco_5yr_usd":242.89,"billed_years_for_5yr":5,"tco_10yr_usd":510.39,"transfer_to_spaceship_usd":51.75,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".io","category":"startup","min_years":1,"registrar":"Namecheap","year1_usd":29.98,"promo_year1_usd":null,"renewal_usd":75.98,"renewal_shock_pct":153,"tco_3yr_usd":181.94,"tco_5yr_usd":333.9,"billed_years_for_5yr":5,"tco_10yr_usd":713.8,"transfer_to_spaceship_usd":51.75,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".io","category":"startup","min_years":1,"registrar":"GoDaddy","year1_usd":60.19,"promo_year1_usd":null,"renewal_usd":90.19,"renewal_shock_pct":50,"tco_3yr_usd":240.57,"tco_5yr_usd":420.95,"billed_years_for_5yr":5,"tco_10yr_usd":871.9,"transfer_to_spaceship_usd":51.75,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".io","category":"startup","min_years":1,"registrar":"IONOS","year1_usd":102,"promo_year1_usd":56,"renewal_usd":102,"renewal_shock_pct":82,"tco_3yr_usd":260,"tco_5yr_usd":464,"billed_years_for_5yr":5,"tco_10yr_usd":974,"transfer_to_spaceship_usd":51.75,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".io","category":"startup","min_years":1,"registrar":"Porkbun","year1_usd":28.12,"promo_year1_usd":null,"renewal_usd":51.8,"renewal_shock_pct":84,"tco_3yr_usd":131.72,"tco_5yr_usd":235.32,"billed_years_for_5yr":5,"tco_10yr_usd":494.32,"transfer_to_spaceship_usd":51.75,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".io","category":"startup","min_years":1,"registrar":"Name.com","year1_usd":53.99,"promo_year1_usd":null,"renewal_usd":79.99,"renewal_shock_pct":48,"tco_3yr_usd":213.97,"tco_5yr_usd":373.95,"billed_years_for_5yr":5,"tco_10yr_usd":773.9,"transfer_to_spaceship_usd":51.75,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".co","category":"startup","min_years":1,"registrar":"Spaceship","year1_usd":15.53,"promo_year1_usd":null,"renewal_usd":31.05,"renewal_shock_pct":100,"tco_3yr_usd":77.63,"tco_5yr_usd":139.73,"billed_years_for_5yr":5,"tco_10yr_usd":294.98,"transfer_to_spaceship_usd":31.05,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".co","category":"startup","min_years":1,"registrar":"Dynadot","year1_usd":15.5,"promo_year1_usd":null,"renewal_usd":31.2,"renewal_shock_pct":101,"tco_3yr_usd":77.9,"tco_5yr_usd":140.3,"billed_years_for_5yr":5,"tco_10yr_usd":296.3,"transfer_to_spaceship_usd":31.05,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".co","category":"startup","min_years":1,"registrar":"Namecheap","year1_usd":19.98,"promo_year1_usd":null,"renewal_usd":45.48,"renewal_shock_pct":128,"tco_3yr_usd":110.94,"tco_5yr_usd":201.9,"billed_years_for_5yr":5,"tco_10yr_usd":429.3,"transfer_to_spaceship_usd":31.05,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".co","category":"startup","min_years":1,"registrar":"GoDaddy","year1_usd":18.19,"promo_year1_usd":null,"renewal_usd":60.19,"renewal_shock_pct":231,"tco_3yr_usd":138.57,"tco_5yr_usd":258.95,"billed_years_for_5yr":5,"tco_10yr_usd":559.9,"transfer_to_spaceship_usd":31.05,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".co","category":"startup","min_years":1,"registrar":"IONOS","year1_usd":36,"promo_year1_usd":null,"renewal_usd":48,"renewal_shock_pct":33,"tco_3yr_usd":132,"tco_5yr_usd":228,"billed_years_for_5yr":5,"tco_10yr_usd":468,"transfer_to_spaceship_usd":31.05,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".co","category":"startup","min_years":1,"registrar":"Porkbun","year1_usd":15.76,"promo_year1_usd":null,"renewal_usd":31.2,"renewal_shock_pct":98,"tco_3yr_usd":78.16,"tco_5yr_usd":140.56,"billed_years_for_5yr":5,"tco_10yr_usd":296.56,"transfer_to_spaceship_usd":31.05,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".co","category":"startup","min_years":1,"registrar":"Name.com","year1_usd":29.99,"promo_year1_usd":null,"renewal_usd":44.99,"renewal_shock_pct":50,"tco_3yr_usd":119.97,"tco_5yr_usd":209.95,"billed_years_for_5yr":5,"tco_10yr_usd":434.9,"transfer_to_spaceship_usd":31.05,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".dev","category":"tech","min_years":1,"registrar":"Spaceship","year1_usd":8.48,"promo_year1_usd":null,"renewal_usd":12.62,"renewal_shock_pct":49,"tco_3yr_usd":33.72,"tco_5yr_usd":58.96,"billed_years_for_5yr":5,"tco_10yr_usd":122.06,"transfer_to_spaceship_usd":12.62,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".dev","category":"tech","min_years":1,"registrar":"Dynadot","year1_usd":8,"promo_year1_usd":null,"renewal_usd":12.5,"renewal_shock_pct":56,"tco_3yr_usd":33,"tco_5yr_usd":58,"billed_years_for_5yr":5,"tco_10yr_usd":120.5,"transfer_to_spaceship_usd":12.62,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".dev","category":"tech","min_years":1,"registrar":"Namecheap","year1_usd":10.98,"promo_year1_usd":null,"renewal_usd":21.18,"renewal_shock_pct":93,"tco_3yr_usd":53.34,"tco_5yr_usd":95.7,"billed_years_for_5yr":5,"tco_10yr_usd":201.6,"transfer_to_spaceship_usd":12.62,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".dev","category":"tech","min_years":1,"registrar":"GoDaddy","year1_usd":16.19,"promo_year1_usd":null,"renewal_usd":24.19,"renewal_shock_pct":49,"tco_3yr_usd":64.57,"tco_5yr_usd":112.95,"billed_years_for_5yr":5,"tco_10yr_usd":233.9,"transfer_to_spaceship_usd":12.62,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".dev","category":"tech","min_years":1,"registrar":"IONOS","year1_usd":12.5,"promo_year1_usd":null,"renewal_usd":25,"renewal_shock_pct":100,"tco_3yr_usd":62.5,"tco_5yr_usd":112.5,"billed_years_for_5yr":5,"tco_10yr_usd":237.5,"transfer_to_spaceship_usd":12.62,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".dev","category":"tech","min_years":1,"registrar":"Porkbun","year1_usd":8.75,"promo_year1_usd":null,"renewal_usd":12.87,"renewal_shock_pct":47,"tco_3yr_usd":34.49,"tco_5yr_usd":60.23,"billed_years_for_5yr":5,"tco_10yr_usd":124.58,"transfer_to_spaceship_usd":12.62,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".dev","category":"tech","min_years":1,"registrar":"Name.com","year1_usd":14.99,"promo_year1_usd":null,"renewal_usd":22.99,"renewal_shock_pct":53,"tco_3yr_usd":60.97,"tco_5yr_usd":106.95,"billed_years_for_5yr":5,"tco_10yr_usd":221.9,"transfer_to_spaceship_usd":12.62,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".app","category":"tech","min_years":1,"registrar":"Spaceship","year1_usd":8.48,"promo_year1_usd":null,"renewal_usd":14.69,"renewal_shock_pct":73,"tco_3yr_usd":37.86,"tco_5yr_usd":67.24,"billed_years_for_5yr":5,"tco_10yr_usd":140.69,"transfer_to_spaceship_usd":14.69,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".app","category":"tech","min_years":1,"registrar":"Dynadot","year1_usd":8,"promo_year1_usd":null,"renewal_usd":14.5,"renewal_shock_pct":81,"tco_3yr_usd":37,"tco_5yr_usd":66,"billed_years_for_5yr":5,"tco_10yr_usd":138.5,"transfer_to_spaceship_usd":14.69,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".app","category":"tech","min_years":1,"registrar":"Namecheap","year1_usd":10.98,"promo_year1_usd":null,"renewal_usd":23.18,"renewal_shock_pct":111,"tco_3yr_usd":57.34,"tco_5yr_usd":103.7,"billed_years_for_5yr":5,"tco_10yr_usd":219.6,"transfer_to_spaceship_usd":14.69,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".app","category":"tech","min_years":1,"registrar":"GoDaddy","year1_usd":19.19,"promo_year1_usd":null,"renewal_usd":24.19,"renewal_shock_pct":26,"tco_3yr_usd":67.57,"tco_5yr_usd":115.95,"billed_years_for_5yr":5,"tco_10yr_usd":236.9,"transfer_to_spaceship_usd":14.69,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".app","category":"tech","min_years":1,"registrar":"IONOS","year1_usd":12,"promo_year1_usd":null,"renewal_usd":25,"renewal_shock_pct":108,"tco_3yr_usd":62,"tco_5yr_usd":112,"billed_years_for_5yr":5,"tco_10yr_usd":237,"transfer_to_spaceship_usd":14.69,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".app","category":"tech","min_years":1,"registrar":"Porkbun","year1_usd":8.75,"promo_year1_usd":null,"renewal_usd":14.93,"renewal_shock_pct":71,"tco_3yr_usd":38.61,"tco_5yr_usd":68.47,"billed_years_for_5yr":5,"tco_10yr_usd":143.12,"transfer_to_spaceship_usd":14.69,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".app","category":"tech","min_years":1,"registrar":"Name.com","year1_usd":14.99,"promo_year1_usd":null,"renewal_usd":26.99,"renewal_shock_pct":80,"tco_3yr_usd":68.97,"tco_5yr_usd":122.95,"billed_years_for_5yr":5,"tco_10yr_usd":257.9,"transfer_to_spaceship_usd":14.69,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".net","category":"core","min_years":1,"registrar":"Spaceship","year1_usd":11.4,"promo_year1_usd":null,"renewal_usd":11.4,"renewal_shock_pct":0,"tco_3yr_usd":34.2,"tco_5yr_usd":57,"billed_years_for_5yr":5,"tco_10yr_usd":114,"transfer_to_spaceship_usd":11.4,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".net","category":"core","min_years":1,"registrar":"Dynadot","year1_usd":12.52,"promo_year1_usd":null,"renewal_usd":12.52,"renewal_shock_pct":0,"tco_3yr_usd":37.56,"tco_5yr_usd":62.6,"billed_years_for_5yr":5,"tco_10yr_usd":125.2,"transfer_to_spaceship_usd":11.4,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".net","category":"core","min_years":1,"registrar":"Namecheap","year1_usd":12.48,"promo_year1_usd":null,"renewal_usd":18.78,"renewal_shock_pct":50,"tco_3yr_usd":50.04,"tco_5yr_usd":87.6,"billed_years_for_5yr":5,"tco_10yr_usd":181.5,"transfer_to_spaceship_usd":11.4,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".net","category":"core","min_years":1,"registrar":"GoDaddy","year1_usd":15.19,"promo_year1_usd":null,"renewal_usd":25.19,"renewal_shock_pct":66,"tco_3yr_usd":65.57,"tco_5yr_usd":115.95,"billed_years_for_5yr":5,"tco_10yr_usd":241.9,"transfer_to_spaceship_usd":11.4,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".net","category":"core","min_years":1,"registrar":"IONOS","year1_usd":22,"promo_year1_usd":12,"renewal_usd":22,"renewal_shock_pct":83,"tco_3yr_usd":56,"tco_5yr_usd":100,"billed_years_for_5yr":5,"tco_10yr_usd":210,"transfer_to_spaceship_usd":11.4,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".net","category":"core","min_years":1,"registrar":"Porkbun","year1_usd":12.52,"promo_year1_usd":null,"renewal_usd":12.52,"renewal_shock_pct":0,"tco_3yr_usd":37.56,"tco_5yr_usd":62.6,"billed_years_for_5yr":5,"tco_10yr_usd":125.2,"transfer_to_spaceship_usd":11.4,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".net","category":"core","min_years":1,"registrar":"Name.com","year1_usd":16.49,"promo_year1_usd":null,"renewal_usd":23.99,"renewal_shock_pct":45,"tco_3yr_usd":64.47,"tco_5yr_usd":112.45,"billed_years_for_5yr":5,"tco_10yr_usd":232.4,"transfer_to_spaceship_usd":11.4,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".org","category":"core","min_years":1,"registrar":"Spaceship","year1_usd":6.85,"promo_year1_usd":null,"renewal_usd":11.59,"renewal_shock_pct":69,"tco_3yr_usd":30.03,"tco_5yr_usd":53.21,"billed_years_for_5yr":5,"tco_10yr_usd":111.16,"transfer_to_spaceship_usd":11.29,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".org","category":"core","min_years":1,"registrar":"Dynadot","year1_usd":7.99,"promo_year1_usd":null,"renewal_usd":11.64,"renewal_shock_pct":46,"tco_3yr_usd":31.27,"tco_5yr_usd":54.55,"billed_years_for_5yr":5,"tco_10yr_usd":112.75,"transfer_to_spaceship_usd":11.29,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".org","category":"core","min_years":1,"registrar":"Namecheap","year1_usd":8.48,"promo_year1_usd":null,"renewal_usd":19.18,"renewal_shock_pct":126,"tco_3yr_usd":46.84,"tco_5yr_usd":85.2,"billed_years_for_5yr":5,"tco_10yr_usd":181.1,"transfer_to_spaceship_usd":11.29,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".org","category":"core","min_years":1,"registrar":"GoDaddy","year1_usd":11.99,"promo_year1_usd":null,"renewal_usd":24.19,"renewal_shock_pct":102,"tco_3yr_usd":60.37,"tco_5yr_usd":108.75,"billed_years_for_5yr":5,"tco_10yr_usd":229.7,"transfer_to_spaceship_usd":11.29,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".org","category":"core","min_years":1,"registrar":"IONOS","year1_usd":7,"promo_year1_usd":1,"renewal_usd":20,"renewal_shock_pct":1900,"tco_3yr_usd":41,"tco_5yr_usd":81,"billed_years_for_5yr":5,"tco_10yr_usd":181,"transfer_to_spaceship_usd":11.29,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".org","category":"core","min_years":1,"registrar":"Porkbun","year1_usd":7.98,"promo_year1_usd":null,"renewal_usd":11.84,"renewal_shock_pct":48,"tco_3yr_usd":31.66,"tco_5yr_usd":55.34,"billed_years_for_5yr":5,"tco_10yr_usd":114.54,"transfer_to_spaceship_usd":11.29,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".org","category":"core","min_years":1,"registrar":"Name.com","year1_usd":9.99,"promo_year1_usd":null,"renewal_usd":19.99,"renewal_shock_pct":100,"tco_3yr_usd":49.97,"tco_5yr_usd":89.95,"billed_years_for_5yr":5,"tco_10yr_usd":189.9,"transfer_to_spaceship_usd":11.29,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".xyz","category":"startup","min_years":1,"registrar":"Spaceship","year1_usd":2.06,"promo_year1_usd":null,"renewal_usd":13.97,"renewal_shock_pct":578,"tco_3yr_usd":30,"tco_5yr_usd":57.94,"billed_years_for_5yr":5,"tco_10yr_usd":127.79,"transfer_to_spaceship_usd":13.97,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".xyz","category":"startup","min_years":1,"registrar":"Dynadot","year1_usd":2.04,"promo_year1_usd":null,"renewal_usd":14.45,"renewal_shock_pct":608,"tco_3yr_usd":30.94,"tco_5yr_usd":59.84,"billed_years_for_5yr":5,"tco_10yr_usd":132.09,"transfer_to_spaceship_usd":13.97,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".xyz","category":"startup","min_years":1,"registrar":"Namecheap","year1_usd":2,"promo_year1_usd":null,"renewal_usd":21.68,"renewal_shock_pct":984,"tco_3yr_usd":45.36,"tco_5yr_usd":88.72,"billed_years_for_5yr":5,"tco_10yr_usd":197.12,"transfer_to_spaceship_usd":13.97,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".xyz","category":"startup","min_years":1,"registrar":"GoDaddy","year1_usd":2.99,"promo_year1_usd":null,"renewal_usd":22.99,"renewal_shock_pct":669,"tco_3yr_usd":48.97,"tco_5yr_usd":94.95,"billed_years_for_5yr":5,"tco_10yr_usd":209.9,"transfer_to_spaceship_usd":13.97,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".xyz","category":"startup","min_years":1,"registrar":"Porkbun","year1_usd":2.04,"promo_year1_usd":null,"renewal_usd":14.21,"renewal_shock_pct":597,"tco_3yr_usd":30.46,"tco_5yr_usd":58.88,"billed_years_for_5yr":5,"tco_10yr_usd":129.93,"transfer_to_spaceship_usd":13.97,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".xyz","category":"startup","min_years":1,"registrar":"Name.com","year1_usd":1.99,"promo_year1_usd":null,"renewal_usd":20.99,"renewal_shock_pct":955,"tco_3yr_usd":43.97,"tco_5yr_usd":85.95,"billed_years_for_5yr":5,"tco_10yr_usd":190.9,"transfer_to_spaceship_usd":13.97,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".me","category":"brand","min_years":1,"registrar":"Spaceship","year1_usd":8.7,"promo_year1_usd":null,"renewal_usd":15.53,"renewal_shock_pct":79,"tco_3yr_usd":39.76,"tco_5yr_usd":70.82,"billed_years_for_5yr":5,"tco_10yr_usd":148.47,"transfer_to_spaceship_usd":15.53,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".me","category":"brand","min_years":1,"registrar":"Namecheap","year1_usd":9.98,"promo_year1_usd":null,"renewal_usd":23.98,"renewal_shock_pct":140,"tco_3yr_usd":57.94,"tco_5yr_usd":105.9,"billed_years_for_5yr":5,"tco_10yr_usd":225.8,"transfer_to_spaceship_usd":15.53,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".me","category":"brand","min_years":1,"registrar":"GoDaddy","year1_usd":11.99,"promo_year1_usd":null,"renewal_usd":24.99,"renewal_shock_pct":108,"tco_3yr_usd":61.97,"tco_5yr_usd":111.95,"billed_years_for_5yr":5,"tco_10yr_usd":236.9,"transfer_to_spaceship_usd":15.53,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".me","category":"brand","min_years":1,"registrar":"Porkbun","year1_usd":8.7,"promo_year1_usd":null,"renewal_usd":16.5,"renewal_shock_pct":90,"tco_3yr_usd":41.7,"tco_5yr_usd":74.7,"billed_years_for_5yr":5,"tco_10yr_usd":157.2,"transfer_to_spaceship_usd":15.53,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".me","category":"brand","min_years":1,"registrar":"Name.com","year1_usd":13.99,"promo_year1_usd":null,"renewal_usd":27.99,"renewal_shock_pct":100,"tco_3yr_usd":69.97,"tco_5yr_usd":125.95,"billed_years_for_5yr":5,"tco_10yr_usd":265.9,"transfer_to_spaceship_usd":15.53,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".gg","category":"startup","min_years":1,"registrar":"Spaceship","year1_usd":51.6,"promo_year1_usd":null,"renewal_usd":51.6,"renewal_shock_pct":0,"tco_3yr_usd":154.8,"tco_5yr_usd":258,"billed_years_for_5yr":5,"tco_10yr_usd":516,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".gg","category":"startup","min_years":1,"registrar":"Dynadot","year1_usd":53.5,"promo_year1_usd":null,"renewal_usd":53.5,"renewal_shock_pct":0,"tco_3yr_usd":160.5,"tco_5yr_usd":267.5,"billed_years_for_5yr":5,"tco_10yr_usd":535,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".gg","category":"startup","min_years":1,"registrar":"Namecheap","year1_usd":68.98,"promo_year1_usd":null,"renewal_usd":82.98,"renewal_shock_pct":20,"tco_3yr_usd":234.94,"tco_5yr_usd":400.9,"billed_years_for_5yr":5,"tco_10yr_usd":815.8,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".gg","category":"startup","min_years":1,"registrar":"Porkbun","year1_usd":51.8,"promo_year1_usd":null,"renewal_usd":51.8,"renewal_shock_pct":0,"tco_3yr_usd":155.4,"tco_5yr_usd":259,"billed_years_for_5yr":5,"tco_10yr_usd":518,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".gg","category":"startup","min_years":1,"registrar":"Name.com","year1_usd":129.99,"promo_year1_usd":null,"renewal_usd":129.99,"renewal_shock_pct":0,"tco_3yr_usd":389.97,"tco_5yr_usd":649.95,"billed_years_for_5yr":5,"tco_10yr_usd":1299.9,"transfer_to_spaceship_usd":null,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".so","category":"startup","min_years":1,"registrar":"Dynadot","year1_usd":57.5,"promo_year1_usd":null,"renewal_usd":57.5,"renewal_shock_pct":0,"tco_3yr_usd":172.5,"tco_5yr_usd":287.5,"billed_years_for_5yr":5,"tco_10yr_usd":575.0,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-29"},{"tld":".so","category":"startup","min_years":1,"registrar":"Namecheap","year1_usd":64.98,"promo_year1_usd":null,"renewal_usd":79.98,"renewal_shock_pct":23,"tco_3yr_usd":224.94,"tco_5yr_usd":384.9,"billed_years_for_5yr":5,"tco_10yr_usd":784.8,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".so","category":"startup","min_years":1,"registrar":"Name.com","year1_usd":85.99,"promo_year1_usd":null,"renewal_usd":85.99,"renewal_shock_pct":0,"tco_3yr_usd":257.97,"tco_5yr_usd":429.95,"billed_years_for_5yr":5,"tco_10yr_usd":859.9,"transfer_to_spaceship_usd":null,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".tech","category":"tech","min_years":1,"registrar":"Spaceship","year1_usd":7.42,"promo_year1_usd":null,"renewal_usd":50.92,"renewal_shock_pct":586,"tco_3yr_usd":109.26,"tco_5yr_usd":211.1,"billed_years_for_5yr":5,"tco_10yr_usd":465.7,"transfer_to_spaceship_usd":50.92,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".tech","category":"tech","min_years":1,"registrar":"Namecheap","year1_usd":7.68,"promo_year1_usd":null,"renewal_usd":79.18,"renewal_shock_pct":931,"tco_3yr_usd":166.04,"tco_5yr_usd":324.4,"billed_years_for_5yr":5,"tco_10yr_usd":720.3,"transfer_to_spaceship_usd":50.92,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".tech","category":"tech","min_years":1,"registrar":"GoDaddy","year1_usd":11.99,"promo_year1_usd":null,"renewal_usd":69.99,"renewal_shock_pct":484,"tco_3yr_usd":151.97,"tco_5yr_usd":291.95,"billed_years_for_5yr":5,"tco_10yr_usd":641.9,"transfer_to_spaceship_usd":50.92,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".tech","category":"tech","min_years":1,"registrar":"Porkbun","year1_usd":6.99,"promo_year1_usd":null,"renewal_usd":50.98,"renewal_shock_pct":629,"tco_3yr_usd":108.95,"tco_5yr_usd":210.91,"billed_years_for_5yr":5,"tco_10yr_usd":465.81,"transfer_to_spaceship_usd":50.92,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".tech","category":"tech","min_years":1,"registrar":"Name.com","year1_usd":7.99,"promo_year1_usd":null,"renewal_usd":89.99,"renewal_shock_pct":1026,"tco_3yr_usd":187.97,"tco_5yr_usd":367.95,"billed_years_for_5yr":5,"tco_10yr_usd":817.9,"transfer_to_spaceship_usd":50.92,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".store","category":"brand","min_years":1,"registrar":"Spaceship","year1_usd":1.18,"promo_year1_usd":null,"renewal_usd":20.68,"renewal_shock_pct":1653,"tco_3yr_usd":42.54,"tco_5yr_usd":83.9,"billed_years_for_5yr":5,"tco_10yr_usd":187.3,"transfer_to_spaceship_usd":43.67,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".store","category":"brand","min_years":1,"registrar":"Namecheap","year1_usd":2.98,"promo_year1_usd":null,"renewal_usd":67.18,"renewal_shock_pct":2154,"tco_3yr_usd":137.34,"tco_5yr_usd":271.7,"billed_years_for_5yr":5,"tco_10yr_usd":607.6,"transfer_to_spaceship_usd":43.67,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".store","category":"brand","min_years":1,"registrar":"GoDaddy","year1_usd":2.99,"promo_year1_usd":null,"renewal_usd":69.99,"renewal_shock_pct":2241,"tco_3yr_usd":142.97,"tco_5yr_usd":282.95,"billed_years_for_5yr":5,"tco_10yr_usd":632.9,"transfer_to_spaceship_usd":43.67,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".store","category":"brand","min_years":1,"registrar":"Porkbun","year1_usd":2.49,"promo_year1_usd":null,"renewal_usd":47,"renewal_shock_pct":1788,"tco_3yr_usd":96.49,"tco_5yr_usd":190.49,"billed_years_for_5yr":5,"tco_10yr_usd":425.49,"transfer_to_spaceship_usd":43.67,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".store","category":"brand","min_years":1,"registrar":"Name.com","year1_usd":1.49,"promo_year1_usd":null,"renewal_usd":75.99,"renewal_shock_pct":5000,"tco_3yr_usd":153.47,"tco_5yr_usd":305.45,"billed_years_for_5yr":5,"tco_10yr_usd":685.4,"transfer_to_spaceship_usd":43.67,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".shop","category":"brand","min_years":1,"registrar":"Spaceship","year1_usd":0.9,"promo_year1_usd":null,"renewal_usd":31.25,"renewal_shock_pct":3372,"tco_3yr_usd":63.4,"tco_5yr_usd":125.9,"billed_years_for_5yr":5,"tco_10yr_usd":282.15,"transfer_to_spaceship_usd":31.25,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".shop","category":"brand","min_years":1,"registrar":"Namecheap","year1_usd":1.98,"promo_year1_usd":null,"renewal_usd":49.18,"renewal_shock_pct":2384,"tco_3yr_usd":100.34,"tco_5yr_usd":198.7,"billed_years_for_5yr":5,"tco_10yr_usd":444.6,"transfer_to_spaceship_usd":31.25,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".shop","category":"brand","min_years":1,"registrar":"GoDaddy","year1_usd":2.99,"promo_year1_usd":null,"renewal_usd":54.99,"renewal_shock_pct":1739,"tco_3yr_usd":112.97,"tco_5yr_usd":222.95,"billed_years_for_5yr":5,"tco_10yr_usd":497.9,"transfer_to_spaceship_usd":31.25,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".shop","category":"brand","min_years":1,"registrar":"Porkbun","year1_usd":2.04,"promo_year1_usd":null,"renewal_usd":34.48,"renewal_shock_pct":1590,"tco_3yr_usd":71,"tco_5yr_usd":139.96,"billed_years_for_5yr":5,"tco_10yr_usd":312.36,"transfer_to_spaceship_usd":31.25,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".shop","category":"brand","min_years":1,"registrar":"Name.com","year1_usd":2.99,"promo_year1_usd":null,"renewal_usd":59.99,"renewal_shock_pct":1906,"tco_3yr_usd":122.97,"tco_5yr_usd":242.95,"billed_years_for_5yr":5,"tco_10yr_usd":542.9,"transfer_to_spaceship_usd":31.25,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".cloud","category":"tech","min_years":1,"registrar":"Spaceship","year1_usd":3.49,"promo_year1_usd":null,"renewal_usd":20.9,"renewal_shock_pct":499,"tco_3yr_usd":45.29,"tco_5yr_usd":87.09,"billed_years_for_5yr":5,"tco_10yr_usd":191.59,"transfer_to_spaceship_usd":20.9,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".cloud","category":"tech","min_years":1,"registrar":"GoDaddy","year1_usd":6.99,"promo_year1_usd":null,"renewal_usd":34.99,"renewal_shock_pct":401,"tco_3yr_usd":76.97,"tco_5yr_usd":146.95,"billed_years_for_5yr":5,"tco_10yr_usd":321.9,"transfer_to_spaceship_usd":20.9,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".cloud","category":"tech","min_years":1,"registrar":"Porkbun","year1_usd":3.74,"promo_year1_usd":null,"renewal_usd":21.84,"renewal_shock_pct":484,"tco_3yr_usd":47.42,"tco_5yr_usd":91.1,"billed_years_for_5yr":5,"tco_10yr_usd":200.3,"transfer_to_spaceship_usd":20.9,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".cloud","category":"tech","min_years":1,"registrar":"Name.com","year1_usd":9.99,"promo_year1_usd":null,"renewal_usd":39.99,"renewal_shock_pct":300,"tco_3yr_usd":89.97,"tco_5yr_usd":169.95,"billed_years_for_5yr":5,"tco_10yr_usd":369.9,"transfer_to_spaceship_usd":20.9,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".info","category":"core","min_years":1,"registrar":"Spaceship","year1_usd":3.31,"promo_year1_usd":null,"renewal_usd":21.94,"renewal_shock_pct":563,"tco_3yr_usd":47.19,"tco_5yr_usd":91.07,"billed_years_for_5yr":5,"tco_10yr_usd":200.77,"transfer_to_spaceship_usd":21.94,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".info","category":"core","min_years":1,"registrar":"Namecheap","year1_usd":3.98,"promo_year1_usd":null,"renewal_usd":36.18,"renewal_shock_pct":809,"tco_3yr_usd":76.34,"tco_5yr_usd":148.7,"billed_years_for_5yr":5,"tco_10yr_usd":329.6,"transfer_to_spaceship_usd":21.94,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".info","category":"core","min_years":1,"registrar":"GoDaddy","year1_usd":4.99,"promo_year1_usd":null,"renewal_usd":34.99,"renewal_shock_pct":601,"tco_3yr_usd":74.97,"tco_5yr_usd":144.95,"billed_years_for_5yr":5,"tco_10yr_usd":319.9,"transfer_to_spaceship_usd":21.94,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".info","category":"core","min_years":1,"registrar":"Porkbun","year1_usd":3.56,"promo_year1_usd":null,"renewal_usd":22.45,"renewal_shock_pct":531,"tco_3yr_usd":48.46,"tco_5yr_usd":93.36,"billed_years_for_5yr":5,"tco_10yr_usd":205.61,"transfer_to_spaceship_usd":21.94,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".info","category":"core","min_years":1,"registrar":"Name.com","year1_usd":5.99,"promo_year1_usd":null,"renewal_usd":39.99,"renewal_shock_pct":568,"tco_3yr_usd":85.97,"tco_5yr_usd":165.95,"billed_years_for_5yr":5,"tco_10yr_usd":365.9,"transfer_to_spaceship_usd":21.94,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".biz","category":"core","min_years":1,"registrar":"Spaceship","year1_usd":6.68,"promo_year1_usd":null,"renewal_usd":18.83,"renewal_shock_pct":182,"tco_3yr_usd":44.34,"tco_5yr_usd":82,"billed_years_for_5yr":5,"tco_10yr_usd":176.15,"transfer_to_spaceship_usd":18.83,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".biz","category":"core","min_years":1,"registrar":"Namecheap","year1_usd":6.98,"promo_year1_usd":null,"renewal_usd":29.18,"renewal_shock_pct":318,"tco_3yr_usd":65.34,"tco_5yr_usd":123.7,"billed_years_for_5yr":5,"tco_10yr_usd":269.6,"transfer_to_spaceship_usd":18.83,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".biz","category":"core","min_years":1,"registrar":"GoDaddy","year1_usd":9.99,"promo_year1_usd":null,"renewal_usd":29.99,"renewal_shock_pct":200,"tco_3yr_usd":69.97,"tco_5yr_usd":129.95,"billed_years_for_5yr":5,"tco_10yr_usd":279.9,"transfer_to_spaceship_usd":18.83,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".biz","category":"core","min_years":1,"registrar":"Porkbun","year1_usd":6.95,"promo_year1_usd":null,"renewal_usd":19.36,"renewal_shock_pct":179,"tco_3yr_usd":45.67,"tco_5yr_usd":84.39,"billed_years_for_5yr":5,"tco_10yr_usd":181.19,"transfer_to_spaceship_usd":18.83,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".biz","category":"core","min_years":1,"registrar":"Name.com","year1_usd":11.99,"promo_year1_usd":null,"renewal_usd":31.99,"renewal_shock_pct":167,"tco_3yr_usd":75.97,"tco_5yr_usd":139.95,"billed_years_for_5yr":5,"tco_10yr_usd":299.9,"transfer_to_spaceship_usd":18.83,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".us","category":"country","min_years":1,"registrar":"Spaceship","year1_usd":4.14,"promo_year1_usd":null,"renewal_usd":6.48,"renewal_shock_pct":57,"tco_3yr_usd":17.1,"tco_5yr_usd":30.06,"billed_years_for_5yr":5,"tco_10yr_usd":62.46,"transfer_to_spaceship_usd":6.48,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".us","category":"country","min_years":1,"registrar":"Namecheap","year1_usd":4.98,"promo_year1_usd":null,"renewal_usd":10.98,"renewal_shock_pct":120,"tco_3yr_usd":26.94,"tco_5yr_usd":48.9,"billed_years_for_5yr":5,"tco_10yr_usd":103.8,"transfer_to_spaceship_usd":6.48,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".us","category":"country","min_years":1,"registrar":"GoDaddy","year1_usd":4.99,"promo_year1_usd":null,"renewal_usd":21.99,"renewal_shock_pct":341,"tco_3yr_usd":48.97,"tco_5yr_usd":92.95,"billed_years_for_5yr":5,"tco_10yr_usd":202.9,"transfer_to_spaceship_usd":6.48,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".us","category":"country","min_years":1,"registrar":"Porkbun","year1_usd":4.24,"promo_year1_usd":null,"renewal_usd":8.64,"renewal_shock_pct":104,"tco_3yr_usd":21.52,"tco_5yr_usd":38.8,"billed_years_for_5yr":5,"tco_10yr_usd":82,"transfer_to_spaceship_usd":6.48,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".us","category":"country","min_years":1,"registrar":"Name.com","year1_usd":7.99,"promo_year1_usd":null,"renewal_usd":18.99,"renewal_shock_pct":138,"tco_3yr_usd":45.97,"tco_5yr_usd":83.95,"billed_years_for_5yr":5,"tco_10yr_usd":178.9,"transfer_to_spaceship_usd":6.48,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".de","category":"country","min_years":1,"registrar":"Spaceship","year1_usd":3.95,"promo_year1_usd":null,"renewal_usd":3.95,"renewal_shock_pct":0,"tco_3yr_usd":11.85,"tco_5yr_usd":19.75,"billed_years_for_5yr":5,"tco_10yr_usd":39.5,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".de","category":"country","min_years":1,"registrar":"Dynadot","year1_usd":3.74,"promo_year1_usd":null,"renewal_usd":3.74,"renewal_shock_pct":0,"tco_3yr_usd":11.22,"tco_5yr_usd":18.7,"billed_years_for_5yr":5,"tco_10yr_usd":37.4,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-29"},{"tld":".de","category":"country","min_years":1,"registrar":"Namecheap","year1_usd":7.98,"promo_year1_usd":null,"renewal_usd":9.88,"renewal_shock_pct":24,"tco_3yr_usd":27.74,"tco_5yr_usd":47.5,"billed_years_for_5yr":5,"tco_10yr_usd":96.9,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".de","category":"country","min_years":1,"registrar":"IONOS","year1_usd":9,"promo_year1_usd":null,"renewal_usd":15,"renewal_shock_pct":67,"tco_3yr_usd":39,"tco_5yr_usd":69,"billed_years_for_5yr":5,"tco_10yr_usd":144,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".de","category":"country","min_years":1,"registrar":"Porkbun","year1_usd":5.79,"promo_year1_usd":null,"renewal_usd":5.79,"renewal_shock_pct":0,"tco_3yr_usd":17.37,"tco_5yr_usd":28.95,"billed_years_for_5yr":5,"tco_10yr_usd":57.9,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".de","category":"country","min_years":1,"registrar":"Name.com","year1_usd":19.99,"promo_year1_usd":null,"renewal_usd":19.99,"renewal_shock_pct":0,"tco_3yr_usd":59.97,"tco_5yr_usd":99.95,"billed_years_for_5yr":5,"tco_10yr_usd":199.9,"transfer_to_spaceship_usd":null,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".es","category":"country","min_years":1,"registrar":"IONOS","year1_usd":2,"promo_year1_usd":null,"renewal_usd":15,"renewal_shock_pct":650,"tco_3yr_usd":32,"tco_5yr_usd":62,"billed_years_for_5yr":5,"tco_10yr_usd":137,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".es","category":"country","min_years":1,"registrar":"Name.com","year1_usd":25.99,"promo_year1_usd":null,"renewal_usd":25.99,"renewal_shock_pct":0,"tco_3yr_usd":77.97,"tco_5yr_usd":129.95,"billed_years_for_5yr":5,"tco_10yr_usd":259.9,"transfer_to_spaceship_usd":null,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".uk","category":"country","min_years":1,"registrar":"Spaceship","year1_usd":5.42,"promo_year1_usd":null,"renewal_usd":5.42,"renewal_shock_pct":0,"tco_3yr_usd":16.26,"tco_5yr_usd":27.1,"billed_years_for_5yr":5,"tco_10yr_usd":54.2,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".uk","category":"country","min_years":1,"registrar":"Namecheap","year1_usd":6.98,"promo_year1_usd":null,"renewal_usd":9.98,"renewal_shock_pct":43,"tco_3yr_usd":26.94,"tco_5yr_usd":46.9,"billed_years_for_5yr":5,"tco_10yr_usd":96.8,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".uk","category":"country","min_years":1,"registrar":"GoDaddy","year1_usd":4.99,"promo_year1_usd":null,"renewal_usd":14.99,"renewal_shock_pct":200,"tco_3yr_usd":34.97,"tco_5yr_usd":64.95,"billed_years_for_5yr":5,"tco_10yr_usd":139.9,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".uk","category":"country","min_years":1,"registrar":"Porkbun","year1_usd":5.91,"promo_year1_usd":null,"renewal_usd":5.91,"renewal_shock_pct":0,"tco_3yr_usd":17.73,"tco_5yr_usd":29.55,"billed_years_for_5yr":5,"tco_10yr_usd":59.1,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".uk","category":"country","min_years":1,"registrar":"Name.com","year1_usd":9.99,"promo_year1_usd":null,"renewal_usd":11.99,"renewal_shock_pct":20,"tco_3yr_usd":33.97,"tco_5yr_usd":57.95,"billed_years_for_5yr":5,"tco_10yr_usd":117.9,"transfer_to_spaceship_usd":null,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".ca","category":"country","min_years":1,"registrar":"Spaceship","year1_usd":9.32,"promo_year1_usd":null,"renewal_usd":9.32,"renewal_shock_pct":0,"tco_3yr_usd":27.96,"tco_5yr_usd":46.6,"billed_years_for_5yr":5,"tco_10yr_usd":93.2,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".ca","category":"country","min_years":1,"registrar":"Dynadot","year1_usd":9.1,"promo_year1_usd":null,"renewal_usd":9.1,"renewal_shock_pct":0,"tco_3yr_usd":27.3,"tco_5yr_usd":45.5,"billed_years_for_5yr":5,"tco_10yr_usd":91.0,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-29"},{"tld":".ca","category":"country","min_years":1,"registrar":"Namecheap","year1_usd":11.98,"promo_year1_usd":null,"renewal_usd":14.98,"renewal_shock_pct":25,"tco_3yr_usd":41.94,"tco_5yr_usd":71.9,"billed_years_for_5yr":5,"tco_10yr_usd":146.8,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".ca","category":"country","min_years":1,"registrar":"GoDaddy","year1_usd":9.99,"promo_year1_usd":null,"renewal_usd":19.99,"renewal_shock_pct":100,"tco_3yr_usd":49.97,"tco_5yr_usd":89.95,"billed_years_for_5yr":5,"tco_10yr_usd":189.9,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".ca","category":"country","min_years":1,"registrar":"Porkbun","year1_usd":10.67,"promo_year1_usd":null,"renewal_usd":10.67,"renewal_shock_pct":0,"tco_3yr_usd":32.01,"tco_5yr_usd":53.35,"billed_years_for_5yr":5,"tco_10yr_usd":106.7,"transfer_to_spaceship_usd":null,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".ca","category":"country","min_years":1,"registrar":"Name.com","year1_usd":16.99,"promo_year1_usd":null,"renewal_usd":16.99,"renewal_shock_pct":0,"tco_3yr_usd":50.97,"tco_5yr_usd":84.95,"billed_years_for_5yr":5,"tco_10yr_usd":169.9,"transfer_to_spaceship_usd":null,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".tv","category":"brand","min_years":1,"registrar":"Spaceship","year1_usd":24.98,"promo_year1_usd":null,"renewal_usd":24.98,"renewal_shock_pct":0,"tco_3yr_usd":74.94,"tco_5yr_usd":124.9,"billed_years_for_5yr":5,"tco_10yr_usd":249.8,"transfer_to_spaceship_usd":24.98,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".tv","category":"brand","min_years":1,"registrar":"Namecheap","year1_usd":29.98,"promo_year1_usd":null,"renewal_usd":40.98,"renewal_shock_pct":37,"tco_3yr_usd":111.94,"tco_5yr_usd":193.9,"billed_years_for_5yr":5,"tco_10yr_usd":398.8,"transfer_to_spaceship_usd":24.98,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".tv","category":"brand","min_years":1,"registrar":"GoDaddy","year1_usd":29.99,"promo_year1_usd":null,"renewal_usd":49.99,"renewal_shock_pct":67,"tco_3yr_usd":129.97,"tco_5yr_usd":229.95,"billed_years_for_5yr":5,"tco_10yr_usd":479.9,"transfer_to_spaceship_usd":24.98,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".tv","category":"brand","min_years":1,"registrar":"Porkbun","year1_usd":26.86,"promo_year1_usd":null,"renewal_usd":26.86,"renewal_shock_pct":0,"tco_3yr_usd":80.58,"tco_5yr_usd":134.3,"billed_years_for_5yr":5,"tco_10yr_usd":268.6,"transfer_to_spaceship_usd":24.98,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".tv","category":"brand","min_years":1,"registrar":"Name.com","year1_usd":41.99,"promo_year1_usd":null,"renewal_usd":46.99,"renewal_shock_pct":12,"tco_3yr_usd":135.97,"tco_5yr_usd":229.95,"billed_years_for_5yr":5,"tco_10yr_usd":464.9,"transfer_to_spaceship_usd":24.98,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".cc","category":"brand","min_years":1,"registrar":"Spaceship","year1_usd":3.11,"promo_year1_usd":null,"renewal_usd":8.26,"renewal_shock_pct":166,"tco_3yr_usd":19.63,"tco_5yr_usd":36.15,"billed_years_for_5yr":5,"tco_10yr_usd":77.45,"transfer_to_spaceship_usd":8.26,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".cc","category":"brand","min_years":1,"registrar":"Namecheap","year1_usd":4.98,"promo_year1_usd":null,"renewal_usd":13.98,"renewal_shock_pct":181,"tco_3yr_usd":32.94,"tco_5yr_usd":60.9,"billed_years_for_5yr":5,"tco_10yr_usd":130.8,"transfer_to_spaceship_usd":8.26,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".cc","category":"brand","min_years":1,"registrar":"GoDaddy","year1_usd":9.99,"promo_year1_usd":null,"renewal_usd":24.99,"renewal_shock_pct":150,"tco_3yr_usd":59.97,"tco_5yr_usd":109.95,"billed_years_for_5yr":5,"tco_10yr_usd":234.9,"transfer_to_spaceship_usd":8.26,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".cc","category":"brand","min_years":1,"registrar":"Porkbun","year1_usd":4.24,"promo_year1_usd":null,"renewal_usd":8.7,"renewal_shock_pct":105,"tco_3yr_usd":21.64,"tco_5yr_usd":39.04,"billed_years_for_5yr":5,"tco_10yr_usd":82.54,"transfer_to_spaceship_usd":8.26,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".cc","category":"brand","min_years":1,"registrar":"Name.com","year1_usd":35,"promo_year1_usd":null,"renewal_usd":35,"renewal_shock_pct":0,"tco_3yr_usd":105,"tco_5yr_usd":175,"billed_years_for_5yr":5,"tco_10yr_usd":350,"transfer_to_spaceship_usd":8.26,"free_whois_privacy":false,"verified_date":"2026-12-25"},{"tld":".sh","category":"tech","min_years":1,"registrar":"Spaceship","year1_usd":31.05,"promo_year1_usd":null,"renewal_usd":46.58,"renewal_shock_pct":50,"tco_3yr_usd":124.21,"tco_5yr_usd":217.37,"billed_years_for_5yr":5,"tco_10yr_usd":450.27,"transfer_to_spaceship_usd":46.58,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".sh","category":"tech","min_years":1,"registrar":"Porkbun","year1_usd":32.1,"promo_year1_usd":null,"renewal_usd":47.2,"renewal_shock_pct":47,"tco_3yr_usd":126.5,"tco_5yr_usd":220.9,"billed_years_for_5yr":5,"tco_10yr_usd":456.9,"transfer_to_spaceship_usd":46.58,"free_whois_privacy":true,"verified_date":"2026-12-25"},{"tld":".sh","category":"tech","min_years":1,"registrar":"Name.com","year1_usd":59.99,"promo_year1_usd":null,"renewal_usd":99,"renewal_shock_pct":65,"tco_3yr_usd":257.99,"tco_5yr_usd":455.99,"billed_years_for_5yr":5,"tco_10yr_usd":950.99,"transfer_to_spaceship_usd":46.58,"free_whois_privacy":false,"verified_date":"2026-12-25"}];
+    const PROMOS = [{"registrar":"Spaceship","tld":".com / .net / .io / .xyz","code":"See official offers page","promo_year1_usd":3.8,"standard_year1_usd":9.68,"renewal_usd":10.88,"five_year_total_usd":53.2,"ends":"Check live offers page","conditions":"Spaceship publishes rotating first-year promo offers directly on its official offers page (1 per customer, new standard registrations only; standard 5-year total shown uses $9.68 Year 1 + 4 x $10.88).","live_url":"https://findadomain.name/promo-codes/spaceship?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco"},{"registrar":"Namecheap","tld":".com","code":"NEWCOM648","promo_year1_usd":6.68,"standard_year1_usd":12.28,"renewal_usd":20.18,"five_year_total_usd":87.4,"ends":"Ongoing (verified 2026-12-29)","conditions":"$6.48 + $0.20 ICANN fee ($6.68). New customers only. One standard .com per person or household for Year 1. Sign in at Namecheap to apply the code; renews at $20.18/yr.","live_url":"https://findadomain.name/promo-codes/namecheap?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco"},{"registrar":"Dynadot","tld":".com (new registration)","code":"899COM","promo_year1_usd":8.99,"standard_year1_usd":11.62,"renewal_usd":11.62,"five_year_total_usd":55.47,"ends":"2026-12-31","conditions":"Valid through December 31, 2026 or while supply lasts. Partner registrar holds the name in Year 1 (privacy setting and DNSSEC locked in Year 1); renews at $11.62/yr.","live_url":"https://findadomain.name/promo-codes/dynadot?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco"},{"registrar":"Dynadot","tld":".com (inbound transfer)","code":"COMDEC26","promo_year1_usd":10.99,"standard_year1_usd":11.62,"renewal_usd":11.62,"five_year_total_usd":57.47,"ends":"2026-12-31","conditions":"Valid through December 31, 2026. Adds one year to your remaining registration term with free WHOIS privacy; renews at $11.62/yr.","live_url":"https://findadomain.name/domain-transfer-deals?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco"},{"registrar":"IONOS","tld":".com (automatic welcome)","code":"Automatic (no code)","promo_year1_usd":1.0,"standard_year1_usd":10.0,"renewal_usd":20.0,"five_year_total_usd":81.0,"ends":"Ongoing welcome offer","conditions":"New customers only, 1 domain at $1.00 Year 1 automatically at checkout, then $20.00/yr renewal (+1,900% Year-2 jump).","live_url":"https://findadomain.name/promo-codes/ionos?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco"},{"registrar":"IONOS","tld":".ai (automatic welcome, 2-yr min)","code":"Automatic (no code)","promo_year1_usd":60.0,"standard_year1_usd":80.0,"renewal_usd":120.0,"five_year_total_usd":600.0,"ends":"Ongoing welcome offer","conditions":"2-year minimum billing block ($120 initial 2-year term, then $240 per 2-year renewal). Staying live 5 years requires 6 billed years ($600.00 total vs $479.88 at Spaceship).","live_url":"https://findadomain.name/extensions/ai?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco"},{"registrar":"Name.com","tld":".com / eligible TLDs","code":"SAVE15","promo_year1_usd":11.89,"standard_year1_usd":13.99,"renewal_usd":21.99,"five_year_total_usd":99.85,"ends":"Ongoing (verified 2026-12-26)","conditions":"15% off first order for new customers; standard renewal $21.99/yr; WHOIS privacy is an extra annual add-on on many extensions.","live_url":"https://findadomain.name/promo-codes/name-com?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco"}];
+    const RENEWAL_TOP = [{"tld":"store","category":"brand","minYears":1,"billedYears":5,"lowestRenewal":20.68,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":75.99,"highestRenewalSlug":"name.com","highestRenewalName":"Name.com","renewalSpreadPct":267,"worstJumpPct":5000,"worstJumpSlug":"name.com","worstJumpName":"Name.com","worstJumpFirstYear":1.49,"worstJumpRenewal":75.99,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":83.9,"highestTotal":305.45,"horizonSavingsUsd":221.55,"note":"$1.18 intro pricing masks a 17x to 50x renewal leap ($20.68 at Spaceship vs $67.18 at Namecheap and $75.99 at Name.com)."},{"tld":"shop","category":"brand","minYears":1,"billedYears":5,"lowestRenewal":31.25,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":59.99,"highestRenewalSlug":"name.com","highestRenewalName":"Name.com","renewalSpreadPct":92,"worstJumpPct":3372,"worstJumpSlug":"spaceship","worstJumpName":"Spaceship","worstJumpFirstYear":0.9,"worstJumpRenewal":31.25,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":125.9,"highestTotal":242.95,"horizonSavingsUsd":117.05,"note":"Sub-$2 entry deals renew at $31.25 on Spaceship, $49.18 on Namecheap, and $59.99 on Name.com."},{"tld":"org","category":"core","minYears":1,"billedYears":5,"lowestRenewal":11.59,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":24.19,"highestRenewalSlug":"godaddy","highestRenewalName":"GoDaddy","renewalSpreadPct":109,"worstJumpPct":1900,"worstJumpSlug":"ionos","worstJumpName":"IONOS","worstJumpFirstYear":1,"worstJumpRenewal":20,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":53.21,"highestTotal":108.75,"horizonSavingsUsd":55.54,"note":"Intro prices under $9 mask renewals of $19.18 to $24.19; Spaceship renews at $11.59/yr."},{"tld":"com","category":"core","minYears":1,"billedYears":5,"lowestRenewal":10.88,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":22.19,"highestRenewalSlug":"godaddy","highestRenewalName":"GoDaddy","renewalSpreadPct":104,"worstJumpPct":1900,"worstJumpSlug":"ionos","worstJumpName":"IONOS","worstJumpFirstYear":1,"worstJumpRenewal":20,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":53.2,"highestTotal":101.95,"horizonSavingsUsd":48.75,"note":"Standard renewals range from $10.88 at Spaceship to $22.19 at GoDaddy."},{"tld":"tech","category":"tech","minYears":1,"billedYears":5,"lowestRenewal":50.92,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":89.99,"highestRenewalSlug":"name.com","highestRenewalName":"Name.com","renewalSpreadPct":77,"worstJumpPct":1026,"worstJumpSlug":"name.com","worstJumpName":"Name.com","worstJumpFirstYear":7.99,"worstJumpRenewal":89.99,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":211.1,"highestTotal":367.95,"horizonSavingsUsd":156.85,"note":"One of the steepest renewal shocks in domains: $7 first year jumping to $50.92 at Spaceship or $79.18 at Namecheap."},{"tld":"xyz","category":"startup","minYears":1,"billedYears":5,"lowestRenewal":13.97,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":22.99,"highestRenewalSlug":"godaddy","highestRenewalName":"GoDaddy","renewalSpreadPct":65,"worstJumpPct":984,"worstJumpSlug":"namecheap","worstJumpName":"Namecheap","worstJumpFirstYear":2,"worstJumpRenewal":21.68,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":57.94,"highestTotal":94.95,"horizonSavingsUsd":37.01,"note":"Classic $2 intro rate that jumps 7x to 10x at renewal ($13.97 at Spaceship vs $21.68 at Namecheap)."},{"tld":"info","category":"core","minYears":1,"billedYears":5,"lowestRenewal":21.94,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":39.99,"highestRenewalSlug":"name.com","highestRenewalName":"Name.com","renewalSpreadPct":82,"worstJumpPct":809,"worstJumpSlug":"namecheap","worstJumpName":"Namecheap","worstJumpFirstYear":3.98,"worstJumpRenewal":36.18,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":91.07,"highestTotal":165.95,"horizonSavingsUsd":74.88,"note":"Cheap year-one promos ($3.31) jump 6x to 10x at renewal ($21.94 on Spaceship vs $36.18 on Namecheap)."},{"tld":"es","category":"country","minYears":1,"billedYears":5,"lowestRenewal":15,"lowestRenewalSlug":"ionos","lowestRenewalName":"IONOS","highestRenewal":25.99,"highestRenewalSlug":"name.com","highestRenewalName":"Name.com","renewalSpreadPct":73,"worstJumpPct":650,"worstJumpSlug":"ionos","worstJumpName":"IONOS","worstJumpFirstYear":2,"worstJumpRenewal":15,"bestPayingSlug":"ionos","bestPayingName":"IONOS","bestPayingTotal":62,"highestTotal":129.95,"horizonSavingsUsd":67.95,"note":"Spanish ccTLD with steady pricing across European registrars; IONOS Spain offers low entry rates."},{"tld":"cloud","category":"tech","minYears":1,"billedYears":5,"lowestRenewal":20.9,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":39.99,"highestRenewalSlug":"name.com","highestRenewalName":"Name.com","renewalSpreadPct":91,"worstJumpPct":499,"worstJumpSlug":"spaceship","worstJumpName":"Spaceship","worstJumpFirstYear":3.49,"worstJumpRenewal":20.9,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":87.09,"highestTotal":169.95,"horizonSavingsUsd":82.86,"note":"$3.49 intro pricing renews at $20.90 on Spaceship vs $39.99 on Name.com."},{"tld":"us","category":"country","minYears":1,"billedYears":5,"lowestRenewal":6.48,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":21.99,"highestRenewalSlug":"godaddy","highestRenewalName":"GoDaddy","renewalSpreadPct":239,"worstJumpPct":341,"worstJumpSlug":"godaddy","worstJumpName":"GoDaddy","worstJumpFirstYear":4.99,"worstJumpRenewal":21.99,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":30.06,"highestTotal":92.95,"horizonSavingsUsd":62.89,"note":"Low-cost US ccTLD ($6.48 renewal at Spaceship vs $18.99 at Name.com); WHOIS privacy is restricted by registry policy."},{"tld":"biz","category":"core","minYears":1,"billedYears":5,"lowestRenewal":18.83,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":31.99,"highestRenewalSlug":"name.com","highestRenewalName":"Name.com","renewalSpreadPct":70,"worstJumpPct":318,"worstJumpSlug":"namecheap","worstJumpName":"Namecheap","worstJumpFirstYear":6.98,"worstJumpRenewal":29.18,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":82,"highestTotal":139.95,"horizonSavingsUsd":57.95,"note":"Renewals range from $18.83 at Spaceship to $31.99 at Name.com."},{"tld":"co","category":"startup","minYears":1,"billedYears":5,"lowestRenewal":31.05,"lowestRenewalSlug":"spaceship","lowestRenewalName":"Spaceship","highestRenewal":60.19,"highestRenewalSlug":"godaddy","highestRenewalName":"GoDaddy","renewalSpreadPct":94,"worstJumpPct":231,"worstJumpSlug":"godaddy","worstJumpName":"GoDaddy","worstJumpFirstYear":18.19,"worstJumpRenewal":60.19,"bestPayingSlug":"spaceship","bestPayingName":"Spaceship","bestPayingTotal":139.73,"highestTotal":258.95,"horizonSavingsUsd":119.22,"note":"Aggressive year-one discounts ($15 to $18) double or triple at renewal: $31.05 at Spaceship vs $60.19 at GoDaddy."}];
+    const REGISTRAR_LINKS = {
+      "Spaceship": "https://findadomain.name/promo-codes/spaceship?" + UTM,
+      "Dynadot": "https://findadomain.name/promo-codes/dynadot?" + UTM,
+      "Namecheap": "https://findadomain.name/promo-codes/namecheap?" + UTM,
+      "IONOS": "https://findadomain.name/promo-codes/ionos?" + UTM,
+      "Porkbun": "https://findadomain.name/registrar-prices?" + UTM,
+      "Name.com": "https://findadomain.name/promo-codes/name-com?" + UTM,
+      "GoDaddy": "https://findadomain.name/registrar-prices?" + UTM
+    };
+
+    let records = FALLBACK_RECORDS;
+    let selectedTlds = new Set([".com", ".ai"]);
+
+    const usd = (n) => "$" + Number(n).toFixed(2);
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+    function allTlds() {
+      return [...new Set(records.map((r) => r.tld))];
+    }
+
+    function renderTldControls() {
+      const featured = [".com", ".ai", ".io", ".co", ".dev", ".app", ".net", ".org", ".xyz", ".store"];
+      const quick = document.getElementById("quick-tlds");
+      quick.innerHTML = featured.map((tld) => {
+        const active = selectedTlds.has(tld) ? " active" : "";
+        return `<label class="tld-chip${active}" data-tld="${tld}"><input type="checkbox" ${active ? "checked" : ""} />${tld}</label>`;
+      }).join("");
+
+      quick.querySelectorAll(".tld-chip").forEach((el) => {
+        el.addEventListener("click", (e) => {
+          e.preventDefault();
+          const t = el.getAttribute("data-tld");
+          if (selectedTlds.has(t)) {
+            if (selectedTlds.size > 1) selectedTlds.delete(t);
+          } else {
+            selectedTlds.add(t);
+          }
+          renderTldControls();
+          renderCalc();
+        });
+      });
+
+      const sel = document.getElementById("extra-tld");
+      const extras = allTlds().filter((t) => !featured.includes(t));
+      sel.innerHTML = `<option value="">+ Add extension (${extras.length} more)</option>` +
+        extras.map((t) => `<option value="${t}">${t}${selectedTlds.has(t) ? " (selected)" : ""}</option>`).join("");
+    }
+
+    document.getElementById("extra-tld").addEventListener("change", (e) => {
+      const v = e.target.value;
+      if (v) {
+        selectedTlds.add(v);
+        renderTldControls();
+        renderCalc();
+        e.target.value = "";
+      }
+    });
+
+    function calcRecord(rec, years, qty, usePromo) {
+      const minY = Number(rec.min_years || 1);
+      const billed = Math.ceil(years / minY) * minY;
+      const stdY1 = Number(rec.year1_usd);
+      const promoY1 = rec.promo_year1_usd != null ? Number(rec.promo_year1_usd) : null;
+      const ren = Number(rec.renewal_usd);
+      const promoCount = (usePromo && promoY1 != null) ? Math.min(qty, 1) : 0;
+      const stdCount = qty - promoCount;
+      const initCost = (promoCount * (promoY1 || stdY1) * minY) + (stdCount * stdY1 * minY);
+      const renYears = Math.max(0, billed - minY);
+      const total = initCost + (qty * renYears * ren);
+      return { billed, initCost, renPerYear: qty * ren, total };
+    }
+
+    function renderCalc() {
+      const years = Number(document.getElementById("horizon-select").value) || 5;
+      const qty = Math.max(1, Math.min(100, Number(document.getElementById("qty-input").value) || 1));
+      const usePromo = document.getElementById("promo-toggle").checked;
+      const tlds = [...selectedTlds];
+      document.getElementById("total-col-hdr").textContent = `${years}-Yr Total`;
+
+      const aiCallout = document.getElementById("ai-callout");
+      if (selectedTlds.has(".ai") && years % 2 === 1) {
+        const billedAi = Math.ceil(years / 2) * 2;
+        aiCallout.style.display = "block";
+        aiCallout.innerHTML = `<strong>.ai 2-year billing rule:</strong> Keeping a .ai domain live for ${years} years requires paying for <strong>${billedAi} billed years</strong> (${billedAi / 2} two-year cycles). Choosing Spaceship ($79.98/yr) over the highest major registrar ($160.19/yr renewal) saves <strong>$371.26</strong> per .ai domain over 5 years.`;
+      } else {
+        aiCallout.style.display = "none";
+      }
+
+      const regs = [...new Set(records.map((r) => r.registrar))];
+      const summary = [];
+      for (const reg of regs) {
+        let covered = 0, initSum = 0, renSum = 0, totalSum = 0, freeWhois = true;
+        for (const tld of tlds) {
+          const rec = records.find((r) => r.tld === tld && r.registrar === reg);
+          if (!rec) continue;
+          covered++;
+          const c = calcRecord(rec, years, qty, usePromo);
+          initSum += c.initCost;
+          renSum += c.renPerYear;
+          totalSum += c.total;
+          if (!rec.free_whois_privacy) freeWhois = false;
+        }
+        if (covered === tlds.length) {
+          summary.push({ reg, initSum, renSum, totalSum, freeWhois });
+        }
+      }
+      summary.sort((a, b) => a.totalSum - b.totalSum);
+
+      const best = summary[0];
+      const worst = summary[summary.length - 1];
+      const spread = best && worst ? (worst.totalSum - best.totalSum) : 0;
+
+      document.getElementById("kpi-grid").innerHTML = best ? `
+        <div class="kpi">
+          <div class="kpi-label">Selected Portfolio</div>
+          <div class="kpi-val">${tlds.length * qty} domain${tlds.length * qty === 1 ? "" : "s"}</div>
+          <div class="kpi-note">${tlds.join(", ")} for ${years} yrs</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Lowest ${years}-Yr Total</div>
+          <div class="kpi-val">${usd(best.totalSum)}</div>
+          <div class="kpi-note">${esc(best.reg)} (ICANN fee included)</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Highest ${years}-Yr Total</div>
+          <div class="kpi-val">${usd(worst.totalSum)}</div>
+          <div class="kpi-note">${esc(worst.reg)}</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Max Registrar Savings</div>
+          <div class="kpi-val">${usd(spread)}</div>
+          <div class="kpi-note">Avoided renewal markup</div>
+        </div>
+      ` : "";
+
+      const primaryTld = tlds[0].replace(".", "");
+      document.getElementById("calc-tbody").innerHTML = summary.map((row, idx) => {
+        const diff = row.totalSum - best.totalSum;
+        const link = tlds.length === 1
+          ? `https://findadomain.name/extensions/${primaryTld}?${UTM}`
+          : (REGISTRAR_LINKS[row.reg] || `https://findadomain.name/registrar-prices?${UTM}`);
+        return `
+          <tr>
+            <td><strong>${esc(row.reg)}</strong> ${idx === 0 ? '<span class="badge badge-ok">Lowest</span>' : ""}</td>
+            <td class="num">${usd(row.initSum)}</td>
+            <td class="num">${usd(row.renSum)}</td>
+            <td class="num"><strong>${usd(row.totalSum)}</strong></td>
+            <td class="num">${idx === 0 ? "$0.00" : "+" + usd(diff)}</td>
+            <td>${row.freeWhois ? '<span class="badge badge-ok">Free</span>' : '<span class="badge badge-warn">Extra</span>'}</td>
+            <td><a class="btn btn-sm ${idx === 0 ? "" : "btn-ghost"}" href="${link}" target="_blank" rel="noopener">Compare live</a></td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function renderPromos() {
+      document.getElementById("promo-tbody").innerHTML = PROMOS.map((p) => `
+        <tr>
+          <td><strong>${esc(p.registrar)}</strong></td>
+          <td>${esc(p.tld)}</td>
+          <td><code>${esc(p.code)}</code></td>
+          <td class="num">${usd(p.promo_year1_usd)}</td>
+          <td class="num">${usd(p.renewal_usd)}</td>
+          <td class="num"><strong>${usd(p.five_year_total_usd)}</strong></td>
+          <td>
+            <div style="font-size:12.5px; color:var(--muted); margin-bottom:5px;">${esc(p.conditions)}</div>
+            <a href="${esc(p.live_url)}" target="_blank" rel="noopener" style="font-size:12.5px; font-weight:600; color:var(--ink);">View live verified offer &rarr;</a>
+          </td>
+        </tr>
+      `).join("");
+    }
+
+    document.getElementById("horizon-select").addEventListener("change", renderCalc);
+    document.getElementById("qty-input").addEventListener("input", renderCalc);
+    document.getElementById("promo-toggle").addEventListener("change", renderCalc);
+
+    document.getElementById("avail-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const raw = document.getElementById("name-input").value.trim().toLowerCase();
+      const label = raw.replace(/\.[a-z0-9-]+$/i, "").replace(/[^a-z0-9-]/g, "");
+      const status = document.getElementById("avail-status");
+      const box = document.getElementById("avail-results");
+      if (!label || label.length < 2) {
+        status.textContent = "Enter at least 2 letters or digits (for example: pulsegrid).";
+        return;
+      }
+      const checkExts = [".com", ".ai", ".io", ".co", ".dev", ".app"];
+      const domains = checkExts.map((t) => label + t);
+      status.textContent = `Checking live registries for ${domains.join(", ")}...`;
+      box.innerHTML = "";
+      try {
+        const resp = await fetch("https://findadomain.name/api/availability?domains=" + encodeURIComponent(domains.join(",")));
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        const data = await resp.json();
+        status.textContent = `Checked live at ${new Date(data.checked_at || Date.now()).toUTCString()} via Findadomain.name API.`;
+        box.innerHTML = (data.results || []).map((r) => {
+          const avail = Boolean(r.available);
+          const p0 = (r.prices || [])[0];
+          const minY = Number(r.minimum_years || 1);
+          const billed5 = Math.ceil(5 / minY) * minY;
+          const tco5 = p0 ? (p0.first_year_usd * minY + Math.max(0, billed5 - minY) * p0.renewal_usd) : null;
+          const ctaHref = avail
+            ? `https://findadomain.name/register/${encodeURIComponent(r.domain)}?${UTM}`
+            : `https://findadomain.name/?q=${encodeURIComponent(r.domain)}&${UTM}`;
+          return `
+            <div class="avail-card">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span class="avail-dom">${esc(r.domain)}</span>
+                <span class="badge ${avail ? "badge-ok" : "badge-bad"}">${avail ? "Available" : "Taken"}</span>
+              </div>
+              <div style="font-size:12.5px; color:var(--muted);">
+                ${p0 ? `${esc(p0.registrar)}: ${usd(p0.first_year_usd)}/yr first term, ${usd(p0.renewal_usd)}/yr renewal` : "Live pricing on Findadomain.name"}
+                ${tco5 != null ? `<br/><strong>Est. 5-yr total (${billed5} billed yrs): ${usd(tco5)}</strong>` : ""}
+              </div>
+              <a class="btn btn-sm ${avail ? "" : "btn-ghost"}" href="${ctaHref}" target="_blank" rel="noopener">
+                ${avail ? "Compare & Register" : "See Available Alternatives"}
+              </a>
+            </div>
+          `;
+        }).join("");
+      } catch (err) {
+        status.innerHTML = `Could not reach the live API from this browser session. <a href="https://findadomain.name/?q=${encodeURIComponent(label + ".com")}&${UTM}" target="_blank" rel="noopener">Run the live check on Findadomain.name &rarr;</a>`;
+      }
+    });
+
+    // Live-refresh dataset from Findadomain.name CORS feed on load
+    fetch("https://findadomain.name/data/registrar-tco-2027.json")
+      .then((r) => r.ok ? r.json() : null)
+      .then((d) => {
+        if (d && Array.isArray(d.records) && d.records.length > 0) {
+          records = d.records;
+          document.getElementById("feed-badge").textContent = `Live feed: ${d.updated} (${d.tld_count} TLDs)`;
+          renderTldControls();
+          renderCalc();
+        }
+      })
+      .catch(() => {});
+
+    renderTldControls();
+    renderCalc();
+    renderPromos();
+  </script>
+</body>
+</html>

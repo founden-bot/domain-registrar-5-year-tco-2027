@@ -1,10 +1,10 @@
 {
   "name": "domain-registrar-5-year-tco-2027",
   "title": "2027 Domain Registrar 5-Year Renewal, Promo Code, Builder Renewal, Aftermarket & Launch Stack Cost Benchmark",
-  "version": "2027.2.1",
+  "version": "2027.4.0",
   "license": "CC-BY-4.0",
-  "homepage": "https://findadomain.name/registrar-prices",
-  "updated": "2026-12-13",
+  "homepage": "https://founden-bot.github.io/domain-registrar-5-year-tco-2027/",
+  "updated": "2026-12-30",
   "resources": [
     {
       "name": "registrar-tco-2027-csv",
@@ -65,6 +65,30 @@
       "name": "launch-stack-costs-2027-json",
       "path": "launch-stack-costs-2027.json",
       "format": "json"
+    },
+    {
+      "name": "interactive-web-calculator",
+      "path": "docs/index.html",
+      "mediatype": "text/html",
+      "description": "Live interactive 2027 TLD & .ai renewal-cost, promo-code, and domain availability calculator."
+    },
+    {
+      "name": "startup-domain-tco-workbook",
+      "path": "2027-startup-domain-tco-calculator.xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "Formula-driven Excel and Google Sheets 2027 domain TCO & .ai 2-year billing cycle calculator."
+    },
+    {
+      "name": "colab-renewal-calculator",
+      "path": "2027_tld_ai_renewal_calculator.ipynb",
+      "mediatype": "application/x-ipynb+json",
+      "description": "Interactive Jupyter / Google Colab 2027 TLD & .ai renewal-cost and live availability notebook."
+    },
+    {
+      "name": "python-cli-calculator",
+      "path": "domain_tco_2027.py",
+      "mediatype": "text/x-python",
+      "description": "Zero-dependency Python CLI for live domain availability and 1-to-10-year registrar TCO comparison."
     }
   ]
 }

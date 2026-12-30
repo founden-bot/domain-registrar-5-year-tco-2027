@@ -1,17 +1,18 @@
 {
   "name": "2027 Domain Registrar 5-Year Renewal Cost & TCO Dataset",
-  "version": "2027.1",
-  "updated": "2026-12-08",
+  "version": "2027.2",
+  "updated": "2026-12-29",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "Findadomain.name",
   "interactive_comparator": "https://findadomain.name/registrar-prices",
+  "canonical_feed": "https://findadomain.name/feeds/domain-pricing.json",
   "mcp_endpoint": "https://findadomain.name/api/mcp",
   "currency": "USD",
   "icann_fee_included": true,
-  "record_count": 127,
+  "record_count": 140,
   "tld_count": 26,
-  "registrar_count": 6,
+  "registrar_count": 7,
   "records": [
     {
       "tld": ".com",
@@ -26,24 +27,43 @@
       "tco_5yr_usd": 53.2,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 107.6,
+      "transfer_to_spaceship_usd": 10.38,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".com",
+      "category": "core",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 11.62,
+      "promo_year1_usd": null,
+      "renewal_usd": 11.62,
+      "renewal_shock_pct": 0,
+      "tco_3yr_usd": 34.86,
+      "tco_5yr_usd": 58.1,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 116.2,
+      "transfer_to_spaceship_usd": 10.38,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".com",
       "category": "core",
       "min_years": 1,
       "registrar": "Namecheap",
-      "year1_usd": 12.08,
-      "promo_year1_usd": 6.48,
+      "year1_usd": 12.28,
+      "promo_year1_usd": 6.68,
       "renewal_usd": 20.18,
-      "renewal_shock_pct": 211,
-      "tco_3yr_usd": 46.84,
-      "tco_5yr_usd": 87.2,
+      "renewal_shock_pct": 202,
+      "tco_3yr_usd": 47.04,
+      "tco_5yr_usd": 87.4,
       "billed_years_for_5yr": 5,
-      "tco_10yr_usd": 188.1,
+      "tco_10yr_usd": 188.3,
+      "transfer_to_spaceship_usd": 10.38,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".com",
@@ -58,24 +78,26 @@
       "tco_5yr_usd": 100.75,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 211.7,
+      "transfer_to_spaceship_usd": 10.38,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".com",
       "category": "core",
       "min_years": 1,
       "registrar": "IONOS",
-      "year1_usd": 1,
-      "promo_year1_usd": null,
+      "year1_usd": 10,
+      "promo_year1_usd": 1,
       "renewal_usd": 20,
       "renewal_shock_pct": 1900,
       "tco_3yr_usd": 41,
       "tco_5yr_usd": 81,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 181,
+      "transfer_to_spaceship_usd": 10.38,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".com",
@@ -90,8 +112,9 @@
       "tco_5yr_usd": 59.05,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 118.1,
+      "transfer_to_spaceship_usd": 10.38,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".com",
@@ -106,8 +129,9 @@
       "tco_5yr_usd": 101.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 211.9,
+      "transfer_to_spaceship_usd": 10.38,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".ai",
@@ -122,8 +146,26 @@
       "tco_5yr_usd": 479.88,
       "billed_years_for_5yr": 6,
       "tco_10yr_usd": 799.8,
+      "transfer_to_spaceship_usd": 159.96,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".ai",
+      "category": "startup",
+      "min_years": 2,
+      "registrar": "Dynadot",
+      "year1_usd": 85.6,
+      "promo_year1_usd": null,
+      "renewal_usd": 85.6,
+      "renewal_shock_pct": 0,
+      "tco_3yr_usd": 342.4,
+      "tco_5yr_usd": 513.6,
+      "billed_years_for_5yr": 6,
+      "tco_10yr_usd": 856,
+      "transfer_to_spaceship_usd": 159.96,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".ai",
@@ -138,8 +180,9 @@
       "tco_5yr_usd": 639.88,
       "billed_years_for_5yr": 6,
       "tco_10yr_usd": 1099.8,
+      "transfer_to_spaceship_usd": 159.96,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".ai",
@@ -154,24 +197,26 @@
       "tco_5yr_usd": 851.14,
       "billed_years_for_5yr": 6,
       "tco_10yr_usd": 1491.9,
+      "transfer_to_spaceship_usd": 159.96,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".ai",
       "category": "startup",
       "min_years": 2,
       "registrar": "IONOS",
-      "year1_usd": 85,
-      "promo_year1_usd": null,
+      "year1_usd": 80,
+      "promo_year1_usd": 60,
       "renewal_usd": 120,
-      "renewal_shock_pct": 41,
-      "tco_3yr_usd": 410,
-      "tco_5yr_usd": 650,
+      "renewal_shock_pct": 100,
+      "tco_3yr_usd": 360,
+      "tco_5yr_usd": 600,
       "billed_years_for_5yr": 6,
-      "tco_10yr_usd": 1130,
+      "tco_10yr_usd": 1080,
+      "transfer_to_spaceship_usd": 159.96,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".ai",
@@ -186,8 +231,9 @@
       "tco_5yr_usd": 496.2,
       "billed_years_for_5yr": 6,
       "tco_10yr_usd": 827,
+      "transfer_to_spaceship_usd": 159.96,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".io",
@@ -202,8 +248,26 @@
       "tco_5yr_usd": 238.98,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 497.73,
+      "transfer_to_spaceship_usd": 51.75,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".io",
+      "category": "startup",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 28.89,
+      "promo_year1_usd": null,
+      "renewal_usd": 53.5,
+      "renewal_shock_pct": 85,
+      "tco_3yr_usd": 135.89,
+      "tco_5yr_usd": 242.89,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 510.39,
+      "transfer_to_spaceship_usd": 51.75,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".io",
@@ -218,8 +282,9 @@
       "tco_5yr_usd": 333.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 713.8,
+      "transfer_to_spaceship_usd": 51.75,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".io",
@@ -234,24 +299,26 @@
       "tco_5yr_usd": 420.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 871.9,
+      "transfer_to_spaceship_usd": 51.75,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".io",
       "category": "startup",
       "min_years": 1,
       "registrar": "IONOS",
-      "year1_usd": 35,
-      "promo_year1_usd": null,
-      "renewal_usd": 90,
-      "renewal_shock_pct": 157,
-      "tco_3yr_usd": 215,
-      "tco_5yr_usd": 395,
+      "year1_usd": 102,
+      "promo_year1_usd": 56,
+      "renewal_usd": 102,
+      "renewal_shock_pct": 82,
+      "tco_3yr_usd": 260,
+      "tco_5yr_usd": 464,
       "billed_years_for_5yr": 5,
-      "tco_10yr_usd": 845,
+      "tco_10yr_usd": 974,
+      "transfer_to_spaceship_usd": 51.75,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".io",
@@ -266,8 +333,9 @@
       "tco_5yr_usd": 235.32,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 494.32,
+      "transfer_to_spaceship_usd": 51.75,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".io",
@@ -282,8 +350,9 @@
       "tco_5yr_usd": 373.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 773.9,
+      "transfer_to_spaceship_usd": 51.75,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".co",
@@ -298,8 +367,26 @@
       "tco_5yr_usd": 139.73,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 294.98,
+      "transfer_to_spaceship_usd": 31.05,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".co",
+      "category": "startup",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 15.5,
+      "promo_year1_usd": null,
+      "renewal_usd": 31.2,
+      "renewal_shock_pct": 101,
+      "tco_3yr_usd": 77.9,
+      "tco_5yr_usd": 140.3,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 296.3,
+      "transfer_to_spaceship_usd": 31.05,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".co",
@@ -314,8 +401,9 @@
       "tco_5yr_usd": 201.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 429.3,
+      "transfer_to_spaceship_usd": 31.05,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".co",
@@ -330,24 +418,26 @@
       "tco_5yr_usd": 258.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 559.9,
+      "transfer_to_spaceship_usd": 31.05,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".co",
       "category": "startup",
       "min_years": 1,
       "registrar": "IONOS",
-      "year1_usd": 12,
+      "year1_usd": 36,
       "promo_year1_usd": null,
       "renewal_usd": 48,
-      "renewal_shock_pct": 300,
-      "tco_3yr_usd": 108,
-      "tco_5yr_usd": 204,
+      "renewal_shock_pct": 33,
+      "tco_3yr_usd": 132,
+      "tco_5yr_usd": 228,
       "billed_years_for_5yr": 5,
-      "tco_10yr_usd": 444,
+      "tco_10yr_usd": 468,
+      "transfer_to_spaceship_usd": 31.05,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".co",
@@ -362,8 +452,9 @@
       "tco_5yr_usd": 140.56,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 296.56,
+      "transfer_to_spaceship_usd": 31.05,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".co",
@@ -378,8 +469,9 @@
       "tco_5yr_usd": 209.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 434.9,
+      "transfer_to_spaceship_usd": 31.05,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".dev",
@@ -394,8 +486,26 @@
       "tco_5yr_usd": 58.96,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 122.06,
+      "transfer_to_spaceship_usd": 12.62,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".dev",
+      "category": "tech",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 8,
+      "promo_year1_usd": null,
+      "renewal_usd": 12.5,
+      "renewal_shock_pct": 56,
+      "tco_3yr_usd": 33,
+      "tco_5yr_usd": 58,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 120.5,
+      "transfer_to_spaceship_usd": 12.62,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".dev",
@@ -410,8 +520,9 @@
       "tco_5yr_usd": 95.7,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 201.6,
+      "transfer_to_spaceship_usd": 12.62,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".dev",
@@ -426,24 +537,26 @@
       "tco_5yr_usd": 112.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 233.9,
+      "transfer_to_spaceship_usd": 12.62,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".dev",
       "category": "tech",
       "min_years": 1,
       "registrar": "IONOS",
-      "year1_usd": 12,
+      "year1_usd": 12.5,
       "promo_year1_usd": null,
       "renewal_usd": 25,
-      "renewal_shock_pct": 108,
-      "tco_3yr_usd": 62,
-      "tco_5yr_usd": 112,
+      "renewal_shock_pct": 100,
+      "tco_3yr_usd": 62.5,
+      "tco_5yr_usd": 112.5,
       "billed_years_for_5yr": 5,
-      "tco_10yr_usd": 237,
+      "tco_10yr_usd": 237.5,
+      "transfer_to_spaceship_usd": 12.62,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".dev",
@@ -458,8 +571,9 @@
       "tco_5yr_usd": 60.23,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 124.58,
+      "transfer_to_spaceship_usd": 12.62,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".dev",
@@ -474,8 +588,9 @@
       "tco_5yr_usd": 106.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 221.9,
+      "transfer_to_spaceship_usd": 12.62,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".app",
@@ -490,8 +605,26 @@
       "tco_5yr_usd": 67.24,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 140.69,
+      "transfer_to_spaceship_usd": 14.69,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".app",
+      "category": "tech",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 8,
+      "promo_year1_usd": null,
+      "renewal_usd": 14.5,
+      "renewal_shock_pct": 81,
+      "tco_3yr_usd": 37,
+      "tco_5yr_usd": 66,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 138.5,
+      "transfer_to_spaceship_usd": 14.69,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".app",
@@ -506,8 +639,9 @@
       "tco_5yr_usd": 103.7,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 219.6,
+      "transfer_to_spaceship_usd": 14.69,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".app",
@@ -522,24 +656,26 @@
       "tco_5yr_usd": 115.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 236.9,
+      "transfer_to_spaceship_usd": 14.69,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".app",
       "category": "tech",
       "min_years": 1,
       "registrar": "IONOS",
-      "year1_usd": 14,
+      "year1_usd": 12,
       "promo_year1_usd": null,
       "renewal_usd": 25,
-      "renewal_shock_pct": 79,
-      "tco_3yr_usd": 64,
-      "tco_5yr_usd": 114,
+      "renewal_shock_pct": 108,
+      "tco_3yr_usd": 62,
+      "tco_5yr_usd": 112,
       "billed_years_for_5yr": 5,
-      "tco_10yr_usd": 239,
+      "tco_10yr_usd": 237,
+      "transfer_to_spaceship_usd": 14.69,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".app",
@@ -554,8 +690,9 @@
       "tco_5yr_usd": 68.47,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 143.12,
+      "transfer_to_spaceship_usd": 14.69,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".app",
@@ -570,8 +707,9 @@
       "tco_5yr_usd": 122.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 257.9,
+      "transfer_to_spaceship_usd": 14.69,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".net",
@@ -586,8 +724,26 @@
       "tco_5yr_usd": 57,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 114,
+      "transfer_to_spaceship_usd": 11.4,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".net",
+      "category": "core",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 12.52,
+      "promo_year1_usd": null,
+      "renewal_usd": 12.52,
+      "renewal_shock_pct": 0,
+      "tco_3yr_usd": 37.56,
+      "tco_5yr_usd": 62.6,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 125.2,
+      "transfer_to_spaceship_usd": 11.4,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".net",
@@ -602,8 +758,9 @@
       "tco_5yr_usd": 87.6,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 181.5,
+      "transfer_to_spaceship_usd": 11.4,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".net",
@@ -618,24 +775,26 @@
       "tco_5yr_usd": 115.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 241.9,
+      "transfer_to_spaceship_usd": 11.4,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".net",
       "category": "core",
       "min_years": 1,
       "registrar": "IONOS",
-      "year1_usd": 6,
-      "promo_year1_usd": null,
-      "renewal_usd": 20,
-      "renewal_shock_pct": 233,
-      "tco_3yr_usd": 46,
-      "tco_5yr_usd": 86,
+      "year1_usd": 22,
+      "promo_year1_usd": 12,
+      "renewal_usd": 22,
+      "renewal_shock_pct": 83,
+      "tco_3yr_usd": 56,
+      "tco_5yr_usd": 100,
       "billed_years_for_5yr": 5,
-      "tco_10yr_usd": 186,
+      "tco_10yr_usd": 210,
+      "transfer_to_spaceship_usd": 11.4,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".net",
@@ -650,8 +809,9 @@
       "tco_5yr_usd": 62.6,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 125.2,
+      "transfer_to_spaceship_usd": 11.4,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".net",
@@ -666,8 +826,9 @@
       "tco_5yr_usd": 112.45,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 232.4,
+      "transfer_to_spaceship_usd": 11.4,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".org",
@@ -682,8 +843,26 @@
       "tco_5yr_usd": 53.21,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 111.16,
+      "transfer_to_spaceship_usd": 11.29,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".org",
+      "category": "core",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 7.99,
+      "promo_year1_usd": null,
+      "renewal_usd": 11.64,
+      "renewal_shock_pct": 46,
+      "tco_3yr_usd": 31.27,
+      "tco_5yr_usd": 54.55,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 112.75,
+      "transfer_to_spaceship_usd": 11.29,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".org",
@@ -698,8 +877,9 @@
       "tco_5yr_usd": 85.2,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 181.1,
+      "transfer_to_spaceship_usd": 11.29,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".org",
@@ -714,24 +894,26 @@
       "tco_5yr_usd": 108.75,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 229.7,
+      "transfer_to_spaceship_usd": 11.29,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".org",
       "category": "core",
       "min_years": 1,
       "registrar": "IONOS",
-      "year1_usd": 5,
-      "promo_year1_usd": null,
+      "year1_usd": 7,
+      "promo_year1_usd": 1,
       "renewal_usd": 20,
-      "renewal_shock_pct": 300,
-      "tco_3yr_usd": 45,
-      "tco_5yr_usd": 85,
+      "renewal_shock_pct": 1900,
+      "tco_3yr_usd": 41,
+      "tco_5yr_usd": 81,
       "billed_years_for_5yr": 5,
-      "tco_10yr_usd": 185,
+      "tco_10yr_usd": 181,
+      "transfer_to_spaceship_usd": 11.29,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".org",
@@ -746,8 +928,9 @@
       "tco_5yr_usd": 55.34,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 114.54,
+      "transfer_to_spaceship_usd": 11.29,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".org",
@@ -762,8 +945,9 @@
       "tco_5yr_usd": 89.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 189.9,
+      "transfer_to_spaceship_usd": 11.29,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".xyz",
@@ -778,8 +962,26 @@
       "tco_5yr_usd": 57.94,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 127.79,
+      "transfer_to_spaceship_usd": 13.97,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".xyz",
+      "category": "startup",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 2.04,
+      "promo_year1_usd": null,
+      "renewal_usd": 14.45,
+      "renewal_shock_pct": 608,
+      "tco_3yr_usd": 30.94,
+      "tco_5yr_usd": 59.84,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 132.09,
+      "transfer_to_spaceship_usd": 13.97,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".xyz",
@@ -794,8 +996,9 @@
       "tco_5yr_usd": 88.72,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 197.12,
+      "transfer_to_spaceship_usd": 13.97,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".xyz",
@@ -810,8 +1013,9 @@
       "tco_5yr_usd": 94.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 209.9,
+      "transfer_to_spaceship_usd": 13.97,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".xyz",
@@ -826,8 +1030,9 @@
       "tco_5yr_usd": 58.88,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 129.93,
+      "transfer_to_spaceship_usd": 13.97,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".xyz",
@@ -842,8 +1047,9 @@
       "tco_5yr_usd": 85.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 190.9,
+      "transfer_to_spaceship_usd": 13.97,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".me",
@@ -858,8 +1064,9 @@
       "tco_5yr_usd": 70.82,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 148.47,
+      "transfer_to_spaceship_usd": 15.53,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".me",
@@ -874,8 +1081,9 @@
       "tco_5yr_usd": 105.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 225.8,
+      "transfer_to_spaceship_usd": 15.53,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".me",
@@ -890,8 +1098,9 @@
       "tco_5yr_usd": 111.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 236.9,
+      "transfer_to_spaceship_usd": 15.53,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".me",
@@ -906,8 +1115,9 @@
       "tco_5yr_usd": 74.7,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 157.2,
+      "transfer_to_spaceship_usd": 15.53,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".me",
@@ -922,8 +1132,9 @@
       "tco_5yr_usd": 125.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 265.9,
+      "transfer_to_spaceship_usd": 15.53,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".gg",
@@ -938,8 +1149,26 @@
       "tco_5yr_usd": 258,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 516,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".gg",
+      "category": "startup",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 53.5,
+      "promo_year1_usd": null,
+      "renewal_usd": 53.5,
+      "renewal_shock_pct": 0,
+      "tco_3yr_usd": 160.5,
+      "tco_5yr_usd": 267.5,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 535,
+      "transfer_to_spaceship_usd": null,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".gg",
@@ -954,8 +1183,9 @@
       "tco_5yr_usd": 400.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 815.8,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".gg",
@@ -970,8 +1200,9 @@
       "tco_5yr_usd": 259,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 518,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".gg",
@@ -986,8 +1217,26 @@
       "tco_5yr_usd": 649.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 1299.9,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".so",
+      "category": "startup",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 57.5,
+      "promo_year1_usd": null,
+      "renewal_usd": 57.5,
+      "renewal_shock_pct": 0,
+      "tco_3yr_usd": 172.5,
+      "tco_5yr_usd": 287.5,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 575.0,
+      "transfer_to_spaceship_usd": null,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-29"
     },
     {
       "tld": ".so",
@@ -1002,8 +1251,9 @@
       "tco_5yr_usd": 384.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 784.8,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".so",
@@ -1018,8 +1268,9 @@
       "tco_5yr_usd": 429.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 859.9,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".tech",
@@ -1034,8 +1285,9 @@
       "tco_5yr_usd": 211.1,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 465.7,
+      "transfer_to_spaceship_usd": 50.92,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".tech",
@@ -1050,8 +1302,9 @@
       "tco_5yr_usd": 324.4,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 720.3,
+      "transfer_to_spaceship_usd": 50.92,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".tech",
@@ -1066,8 +1319,9 @@
       "tco_5yr_usd": 291.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 641.9,
+      "transfer_to_spaceship_usd": 50.92,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".tech",
@@ -1082,8 +1336,9 @@
       "tco_5yr_usd": 210.91,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 465.81,
+      "transfer_to_spaceship_usd": 50.92,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".tech",
@@ -1098,8 +1353,9 @@
       "tco_5yr_usd": 367.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 817.9,
+      "transfer_to_spaceship_usd": 50.92,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".store",
@@ -1114,8 +1370,9 @@
       "tco_5yr_usd": 83.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 187.3,
+      "transfer_to_spaceship_usd": 43.67,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".store",
@@ -1130,8 +1387,9 @@
       "tco_5yr_usd": 271.7,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 607.6,
+      "transfer_to_spaceship_usd": 43.67,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".store",
@@ -1146,8 +1404,9 @@
       "tco_5yr_usd": 282.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 632.9,
+      "transfer_to_spaceship_usd": 43.67,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".store",
@@ -1162,8 +1421,9 @@
       "tco_5yr_usd": 190.49,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 425.49,
+      "transfer_to_spaceship_usd": 43.67,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".store",
@@ -1178,8 +1438,9 @@
       "tco_5yr_usd": 305.45,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 685.4,
+      "transfer_to_spaceship_usd": 43.67,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".shop",
@@ -1194,8 +1455,9 @@
       "tco_5yr_usd": 125.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 282.15,
+      "transfer_to_spaceship_usd": 31.25,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".shop",
@@ -1210,8 +1472,9 @@
       "tco_5yr_usd": 198.7,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 444.6,
+      "transfer_to_spaceship_usd": 31.25,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".shop",
@@ -1226,8 +1489,9 @@
       "tco_5yr_usd": 222.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 497.9,
+      "transfer_to_spaceship_usd": 31.25,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".shop",
@@ -1242,8 +1506,9 @@
       "tco_5yr_usd": 139.96,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 312.36,
+      "transfer_to_spaceship_usd": 31.25,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".shop",
@@ -1258,8 +1523,9 @@
       "tco_5yr_usd": 242.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 542.9,
+      "transfer_to_spaceship_usd": 31.25,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".cloud",
@@ -1274,8 +1540,9 @@
       "tco_5yr_usd": 87.09,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 191.59,
+      "transfer_to_spaceship_usd": 20.9,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".cloud",
@@ -1290,8 +1557,9 @@
       "tco_5yr_usd": 146.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 321.9,
+      "transfer_to_spaceship_usd": 20.9,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".cloud",
@@ -1306,8 +1574,9 @@
       "tco_5yr_usd": 91.1,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 200.3,
+      "transfer_to_spaceship_usd": 20.9,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".cloud",
@@ -1322,8 +1591,9 @@
       "tco_5yr_usd": 169.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 369.9,
+      "transfer_to_spaceship_usd": 20.9,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".info",
@@ -1338,8 +1608,9 @@
       "tco_5yr_usd": 91.07,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 200.77,
+      "transfer_to_spaceship_usd": 21.94,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".info",
@@ -1354,8 +1625,9 @@
       "tco_5yr_usd": 148.7,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 329.6,
+      "transfer_to_spaceship_usd": 21.94,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".info",
@@ -1370,8 +1642,9 @@
       "tco_5yr_usd": 144.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 319.9,
+      "transfer_to_spaceship_usd": 21.94,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".info",
@@ -1386,8 +1659,9 @@
       "tco_5yr_usd": 93.36,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 205.61,
+      "transfer_to_spaceship_usd": 21.94,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".info",
@@ -1402,8 +1676,9 @@
       "tco_5yr_usd": 165.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 365.9,
+      "transfer_to_spaceship_usd": 21.94,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".biz",
@@ -1418,8 +1693,9 @@
       "tco_5yr_usd": 82,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 176.15,
+      "transfer_to_spaceship_usd": 18.83,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".biz",
@@ -1434,8 +1710,9 @@
       "tco_5yr_usd": 123.7,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 269.6,
+      "transfer_to_spaceship_usd": 18.83,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".biz",
@@ -1450,8 +1727,9 @@
       "tco_5yr_usd": 129.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 279.9,
+      "transfer_to_spaceship_usd": 18.83,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".biz",
@@ -1466,8 +1744,9 @@
       "tco_5yr_usd": 84.39,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 181.19,
+      "transfer_to_spaceship_usd": 18.83,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".biz",
@@ -1482,8 +1761,9 @@
       "tco_5yr_usd": 139.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 299.9,
+      "transfer_to_spaceship_usd": 18.83,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".us",
@@ -1498,8 +1778,9 @@
       "tco_5yr_usd": 30.06,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 62.46,
+      "transfer_to_spaceship_usd": 6.48,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".us",
@@ -1514,8 +1795,9 @@
       "tco_5yr_usd": 48.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 103.8,
+      "transfer_to_spaceship_usd": 6.48,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".us",
@@ -1530,8 +1812,9 @@
       "tco_5yr_usd": 92.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 202.9,
+      "transfer_to_spaceship_usd": 6.48,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".us",
@@ -1546,8 +1829,9 @@
       "tco_5yr_usd": 38.8,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 82,
+      "transfer_to_spaceship_usd": 6.48,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".us",
@@ -1562,8 +1846,9 @@
       "tco_5yr_usd": 83.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 178.9,
+      "transfer_to_spaceship_usd": 6.48,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".de",
@@ -1578,8 +1863,26 @@
       "tco_5yr_usd": 19.75,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 39.5,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".de",
+      "category": "country",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 3.74,
+      "promo_year1_usd": null,
+      "renewal_usd": 3.74,
+      "renewal_shock_pct": 0,
+      "tco_3yr_usd": 11.22,
+      "tco_5yr_usd": 18.7,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 37.4,
+      "transfer_to_spaceship_usd": null,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-29"
     },
     {
       "tld": ".de",
@@ -1594,24 +1897,26 @@
       "tco_5yr_usd": 47.5,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 96.9,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".de",
       "category": "country",
       "min_years": 1,
       "registrar": "IONOS",
-      "year1_usd": 1,
+      "year1_usd": 9,
       "promo_year1_usd": null,
       "renewal_usd": 15,
-      "renewal_shock_pct": 1400,
-      "tco_3yr_usd": 31,
-      "tco_5yr_usd": 61,
+      "renewal_shock_pct": 67,
+      "tco_3yr_usd": 39,
+      "tco_5yr_usd": 69,
       "billed_years_for_5yr": 5,
-      "tco_10yr_usd": 136,
+      "tco_10yr_usd": 144,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".de",
@@ -1626,8 +1931,9 @@
       "tco_5yr_usd": 28.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 57.9,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".de",
@@ -1642,8 +1948,9 @@
       "tco_5yr_usd": 99.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 199.9,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".es",
@@ -1658,8 +1965,9 @@
       "tco_5yr_usd": 62,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 137,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".es",
@@ -1674,8 +1982,9 @@
       "tco_5yr_usd": 129.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 259.9,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".uk",
@@ -1690,8 +1999,9 @@
       "tco_5yr_usd": 27.1,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 54.2,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".uk",
@@ -1706,8 +2016,9 @@
       "tco_5yr_usd": 46.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 96.8,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".uk",
@@ -1722,8 +2033,9 @@
       "tco_5yr_usd": 64.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 139.9,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".uk",
@@ -1738,8 +2050,9 @@
       "tco_5yr_usd": 29.55,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 59.1,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".uk",
@@ -1754,8 +2067,9 @@
       "tco_5yr_usd": 57.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 117.9,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".ca",
@@ -1770,8 +2084,26 @@
       "tco_5yr_usd": 46.6,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 93.2,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
+    },
+    {
+      "tld": ".ca",
+      "category": "country",
+      "min_years": 1,
+      "registrar": "Dynadot",
+      "year1_usd": 9.1,
+      "promo_year1_usd": null,
+      "renewal_usd": 9.1,
+      "renewal_shock_pct": 0,
+      "tco_3yr_usd": 27.3,
+      "tco_5yr_usd": 45.5,
+      "billed_years_for_5yr": 5,
+      "tco_10yr_usd": 91.0,
+      "transfer_to_spaceship_usd": null,
+      "free_whois_privacy": true,
+      "verified_date": "2026-12-29"
     },
     {
       "tld": ".ca",
@@ -1786,8 +2118,9 @@
       "tco_5yr_usd": 71.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 146.8,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".ca",
@@ -1802,8 +2135,9 @@
       "tco_5yr_usd": 89.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 189.9,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".ca",
@@ -1818,8 +2152,9 @@
       "tco_5yr_usd": 53.35,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 106.7,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".ca",
@@ -1834,8 +2169,9 @@
       "tco_5yr_usd": 84.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 169.9,
+      "transfer_to_spaceship_usd": null,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".tv",
@@ -1850,8 +2186,9 @@
       "tco_5yr_usd": 124.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 249.8,
+      "transfer_to_spaceship_usd": 24.98,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".tv",
@@ -1866,8 +2203,9 @@
       "tco_5yr_usd": 193.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 398.8,
+      "transfer_to_spaceship_usd": 24.98,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".tv",
@@ -1882,8 +2220,9 @@
       "tco_5yr_usd": 229.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 479.9,
+      "transfer_to_spaceship_usd": 24.98,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".tv",
@@ -1898,8 +2237,9 @@
       "tco_5yr_usd": 134.3,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 268.6,
+      "transfer_to_spaceship_usd": 24.98,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".tv",
@@ -1914,8 +2254,9 @@
       "tco_5yr_usd": 229.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 464.9,
+      "transfer_to_spaceship_usd": 24.98,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".cc",
@@ -1930,8 +2271,9 @@
       "tco_5yr_usd": 36.15,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 77.45,
+      "transfer_to_spaceship_usd": 8.26,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".cc",
@@ -1946,8 +2288,9 @@
       "tco_5yr_usd": 60.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 130.8,
+      "transfer_to_spaceship_usd": 8.26,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".cc",
@@ -1962,8 +2305,9 @@
       "tco_5yr_usd": 109.95,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 234.9,
+      "transfer_to_spaceship_usd": 8.26,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".cc",
@@ -1978,8 +2322,9 @@
       "tco_5yr_usd": 39.04,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 82.54,
+      "transfer_to_spaceship_usd": 8.26,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".cc",
@@ -1994,8 +2339,9 @@
       "tco_5yr_usd": 175,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 350,
+      "transfer_to_spaceship_usd": 8.26,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".sh",
@@ -2010,8 +2356,9 @@
       "tco_5yr_usd": 217.37,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 450.27,
+      "transfer_to_spaceship_usd": 46.58,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".sh",
@@ -2026,8 +2373,9 @@
       "tco_5yr_usd": 220.9,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 456.9,
+      "transfer_to_spaceship_usd": 46.58,
       "free_whois_privacy": true,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     },
     {
       "tld": ".sh",
@@ -2042,8 +2390,9 @@
       "tco_5yr_usd": 455.99,
       "billed_years_for_5yr": 5,
       "tco_10yr_usd": 950.99,
+      "transfer_to_spaceship_usd": 46.58,
       "free_whois_privacy": false,
-      "verified_date": "2026-12-08"
+      "verified_date": "2026-12-25"
     }
   ]
 }

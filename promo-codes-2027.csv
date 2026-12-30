@@ -1,19 +1,8 @@
-tld,min_years,registrar,promo_code,promo_year1_usd,standard_year1_usd,renewal_usd,five_year_total_usd,notes
-com,1,Namecheap,NEWCOM648,6.48,12.08,16.98,87.2,"Ongoing general sale (Impact deal 219457, verified 2026-12-06); sign-in required at checkout; excludes premiums"
-com,1,Spaceship,,9.68,9.68,10.88,53.2,Lowest verified 5-year .com total including ICANN fee; free WHOIS privacy
-com,1,Dynadot,,10.99,10.99,11,58.1,Flat-rate pricing with free WHOIS privacy
-com,1,Cloudflare Registrar,,11.17,11.17,11.17,55.85,At-cost registry wholesale + ICANN fee; requires Cloudflare nameservers
-com,1,Porkbun,,11.06,11.06,11.06,59.05,Flat-margin retail benchmark with free WHOIS privacy
-com,1,IONOS,Intro promo,1,17,17,69,Year-1 teaser rate; renews at standard retail in Year 2+
-com,1,GoDaddy,,11.99,11.99,22.19,100.75,Highest 5-year renewal spread among major US registrars
-ai,2,Spaceship,,79.98,79.98,79.98,479.88,Mandatory 2-year registry billing blocks; 6-year billed total shown
-ai,2,Porkbun,,82.7,82.7,82.7,496.2,Mandatory 2-year registry billing blocks; 6-year billed total shown
-ai,2,Namecheap,,89.98,89.98,114.98,639.88,Mandatory 2-year registry billing blocks; 6-year billed total shown
-ai,2,GoDaddy,,105.19,105.19,160.19,911.14,Mandatory 2-year registry billing blocks; 6-year billed total shown
-io,1,Porkbun,,47.06,47.06,47.06,235.32,Flat-margin 5-year .io benchmark
-io,1,Spaceship,,41.98,41.98,49.25,238.98,Low Year-1 and competitive 5-year .io renewal
-io,1,Namecheap,,45.98,45.98,71.98,333.9,Higher Year 2+ renewal gap
-io,1,GoDaddy,,49.99,49.99,92.74,420.95,High multi-year renewal spread
-co,1,Spaceship,,11.98,11.98,31.94,139.73,Lowest 5-year .co total
-dev,1,Spaceship,,10.98,10.98,11.99,58.96,HSTS HTTPS required by Google Registry
-app,1,Spaceship,,12.98,12.98,13.57,67.24,HSTS HTTPS required by Google Registry
+registrar,tld,code,promo_year1_usd,standard_year1_usd,renewal_usd,five_year_total_usd,ends,conditions,live_url
+Spaceship,.com / .net / .io / .xyz,See official offers page,3.8,9.68,10.88,53.2,Check live offers page,"Spaceship publishes rotating first-year promo offers directly on its official offers page (1 per customer, new standard registrations only; standard 5-year total shown uses $9.68 Year 1 + 4 x $10.88).",https://findadomain.name/promo-codes/spaceship?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco
+Namecheap,.com,NEWCOM648,6.68,12.28,20.18,87.4,Ongoing (verified 2026-12-29),$6.48 + $0.20 ICANN fee ($6.68). New customers only. One standard .com per person or household for Year 1. Sign in at Namecheap to apply the code; renews at $20.18/yr.,https://findadomain.name/promo-codes/namecheap?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco
+Dynadot,.com (new registration),899COM,8.99,11.62,11.62,55.47,2026-12-31,"Valid through December 31, 2026 or while supply lasts. Partner registrar holds the name in Year 1 (privacy setting and DNSSEC locked in Year 1); renews at $11.62/yr.",https://findadomain.name/promo-codes/dynadot?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco
+Dynadot,.com (inbound transfer),COMDEC26,10.99,11.62,11.62,57.47,2026-12-31,"Valid through December 31, 2026. Adds one year to your remaining registration term with free WHOIS privacy; renews at $11.62/yr.",https://findadomain.name/domain-transfer-deals?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco
+IONOS,.com (automatic welcome),Automatic (no code),1.0,10.0,20.0,81.0,Ongoing welcome offer,"New customers only, 1 domain at $1.00 Year 1 automatically at checkout, then $20.00/yr renewal (+1,900% Year-2 jump).",https://findadomain.name/promo-codes/ionos?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco
+IONOS,".ai (automatic welcome, 2-yr min)",Automatic (no code),60.0,80.0,120.0,600.0,Ongoing welcome offer,"2-year minimum billing block ($120 initial 2-year term, then $240 per 2-year renewal). Staying live 5 years requires 6 billed years ($600.00 total vs $479.88 at Spaceship).",https://findadomain.name/extensions/ai?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco
+Name.com,.com / eligible TLDs,SAVE15,11.89,13.99,21.99,99.85,Ongoing (verified 2026-12-26),15% off first order for new customers; standard renewal $21.99/yr; WHOIS privacy is an extra annual add-on on many extensions.,https://findadomain.name/promo-codes/name-com?utm_source=github&utm_medium=utility&utm_campaign=jan2027_tco
