@@ -74,3 +74,17 @@ Keeping a `.ai` domain live across Year 5 requires three 2-year billing cycles (
 ## License
 
 Data and utilities in this repository are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution: **Findadomain.name** (`https://findadomain.name`).
+
+## Live MCP Server for Claude Code, Gemini CLI, Cursor & Grok Bot (v1.0.5)
+
+Query live registration, renewal, and transfer prices across 60+ TLDs directly inside your AI coding assistant via Findadomain.name's keyless MCP endpoint (`https://findadomain.name/api/mcp`, Official MCP Registry `name.findadomain/domain-finder` v1.0.5) or OAuth 2.1 (`https://findadomain.name/api/mcp/connect`):
+
+```bash
+# Claude Code
+claude mcp add --transport http findadomain https://findadomain.name/api/mcp
+
+# Gemini CLI
+gemini extensions install https://github.com/founden-bot/domain-name-skill
+```
+
+Compare live [2027 Domain Transfer Deals](https://findadomain.name/domain-transfer-deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_dist) and [60+ TLD Domain Prices](https://findadomain.name/domain-prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_dist).
