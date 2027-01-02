@@ -94,5 +94,6 @@ Compare live [2027 Domain Transfer Deals](https://findadomain.name/domain-transf
 Check live availability across `.com`, `.ai`, `.io`, `.co`, `.dev`, and `.app`, compare 5-year renewal totals across Spaceship, Dynadot, Namecheap, IONOS, and GoDaddy, and build your Day-1 business email, managed hosting, US/UK LLC, and DNS stack:
 
 - **Interactive Tool:** https://findadomain.name/tools/2027-business-domain-blueprint?utm_source=github&utm_medium=repository&utm_campaign=jan2027_blueprint
+- **Verified January 2027 `.com` Promo Codes & Renewals:** [findadomain.name/promos/com](https://findadomain.name/promos/com?utm_source=github&utm_medium=readme&utm_campaign=jan2027_pull) (Spaceship $3.80 yr-1 / $10.88 renewal, Namecheap `NEWCOM648` $6.48, Dynadot `899COM` $8.99)
 - **Open JSON Feed (CC BY 4.0):** https://findadomain.name/feeds/january-2027-business-launch.json
 - **Keyless Remote MCP (Claude, Perplexity, Gemini CLI, Cursor):** `https://findadomain.name/api/mcp` (`findadomain://feeds/january-2027-business-launch`)
