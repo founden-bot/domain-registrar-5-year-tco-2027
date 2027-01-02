@@ -88,3 +88,11 @@ gemini extensions install https://github.com/founden-bot/domain-name-skill
 ```
 
 Compare live [2027 Domain Transfer Deals](https://findadomain.name/domain-transfer-deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_dist) and [60+ TLD Domain Prices](https://findadomain.name/domain-prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_dist).
+
+## January 2027 New Business Domain & Launch Blueprint
+
+Check live availability across `.com`, `.ai`, `.io`, `.co`, `.dev`, and `.app`, compare 5-year renewal totals across Spaceship, Dynadot, Namecheap, IONOS, and GoDaddy, and build your Day-1 business email, managed hosting, US/UK LLC, and DNS stack:
+
+- **Interactive Tool:** https://findadomain.name/tools/2027-business-domain-blueprint?utm_source=github&utm_medium=repository&utm_campaign=jan2027_blueprint
+- **Open JSON Feed (CC BY 4.0):** https://findadomain.name/feeds/january-2027-business-launch.json
+- **Keyless Remote MCP (Claude, Perplexity, Gemini CLI, Cursor):** `https://findadomain.name/api/mcp` (`findadomain://feeds/january-2027-business-launch`)
